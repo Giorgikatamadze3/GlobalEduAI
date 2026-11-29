@@ -6,15 +6,15 @@
     "license": "MIT",
     "licenseUrl": "https://raw.githubusercontent.com/Hipo/university-domains-list/master/LICENSE.txt",
     "retrievedAt": "2026-11-29",
-    "institutionCount": 10273,
+    "institutionCount": 10275,
     "countryCount": 200,
-    "upstreamRecordCount": 10273,
+    "upstreamRecordCount": 10275,
     "duplicateCount": 0,
     "rejectedCount": 0,
     "coverageNote": "Community-maintained institution directory, including universities, colleges and other listed higher-education providers. Not an exhaustive global register, accreditation confirmation, official admissions listing, or proof of active programs. Country count includes territories and the provider code XK. Unknown program facts must remain unknown.",
     "geographyNote": "Broad geographic grouping for browsing, not membership in the EU or eligibility for a scholarship. Transcontinental countries follow a consistent single-region mapping; geography does not determine admissions rights.",
-    "sourceSha256": "17fe25b78f0441523cff6f007064e95bf96123b12d89c11c03f708ce883ca1db",
-    "sourceEtag": "W/\"88dd56fb31ff3f81b19f80710fa56233f59516a2e4cdafd4039e360beed8e3d7\""
+    "sourceSha256": "eeff5b3de8c258a17e69f795036e85c8365c073a0e4e8c23417a419e7e80336c",
+    "sourceEtag": "W/\"4e823360de60bf75c33515c15bf709190609149f974ff1ae38ad864fadf25bb4\""
   },
   "institutions": [
     {
@@ -11381,6 +11381,26 @@
         "baghlan.edu.af"
       ],
       "website": "http://www.baghlan.edu.af/",
+      "source": {
+        "name": "Hipo University Domains and Names Data List",
+        "url": "https://raw.githubusercontent.com/Hipo/university-domains-list/master/world_universities_and_domains.json",
+        "retrievedAt": "2026-11-29"
+      },
+      "verificationStatus": "directory-listed"
+    },
+    {
+      "id": "inst_24a6cc5bc8501a1c7938f59d",
+      "name": "Baguio Central University",
+      "countryCode": "PH",
+      "country": "ფილიპინები",
+      "countryEnglish": "Philippines",
+      "region": "asia",
+      "city": null,
+      "stateProvince": "Cordillera Administrative Region",
+      "domains": [
+        "bcu.edu.ph"
+      ],
+      "website": "https://www.bcu.edu.ph/",
       "source": {
         "name": "Hipo University Domains and Names Data List",
         "url": "https://raw.githubusercontent.com/Hipo/university-domains-list/master/world_universities_and_domains.json",
@@ -202882,6 +202902,26 @@
         "wcc.vccs.edu"
       ],
       "website": "http://www.wcc.vccs.edu/",
+      "source": {
+        "name": "Hipo University Domains and Names Data List",
+        "url": "https://raw.githubusercontent.com/Hipo/university-domains-list/master/world_universities_and_domains.json",
+        "retrievedAt": "2026-11-29"
+      },
+      "verificationStatus": "directory-listed"
+    },
+    {
+      "id": "inst_405511675ad7f25d924c518d",
+      "name": "Xavier Institute of Engineering",
+      "countryCode": "IN",
+      "country": "ინდოეთი",
+      "countryEnglish": "India",
+      "region": "asia",
+      "city": null,
+      "stateProvince": "Maharashtra",
+      "domains": [
+        "xavier.ac.in"
+      ],
+      "website": "https://www.xavier.ac.in/",
       "source": {
         "name": "Hipo University Domains and Names Data List",
         "url": "https://raw.githubusercontent.com/Hipo/university-domains-list/master/world_universities_and_domains.json",

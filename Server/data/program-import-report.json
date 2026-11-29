@@ -16,8 +16,8 @@
     "checkedAt": "2026-11-29",
     "totalRecords": 12,
     "accepted": 0,
-    "updated": 12,
-    "duplicates": 0,
+    "updated": 0,
+    "duplicates": 12,
     "unmatched": 0,
     "ambiguous": 0,
     "invalid": 0,
@@ -377,9 +377,9 @@
       ],
       "completeness": "partial"
     },
-    "institutionCount": 10275,
+    "institutionCount": 10277,
     "institutionsWithPrograms": 207,
-    "institutionsWithoutPrograms": 10068,
+    "institutionsWithoutPrograms": 10070,
     "programCount": 4394,
     "linkedProgramCount": 4394,
     "unmatchedProgramCount": 0,
@@ -900,7 +900,7 @@
       {
         "id": "world-wisconsin-masters",
         "kind": "institution",
-        "checkedAt": "2026-11-28",
+        "checkedAt": "2026-11-29",
         "programCount": 143,
         "status": "partial",
         "complete": false
@@ -916,7 +916,7 @@
       {
         "id": "world-ubc-masters",
         "kind": "institution",
-        "checkedAt": "2026-11-28",
+        "checkedAt": "2026-11-29",
         "programCount": 215,
         "status": "partial",
         "complete": false
@@ -924,7 +924,7 @@
       {
         "id": "world-edinburgh-masters",
         "kind": "institution",
-        "checkedAt": "2026-11-28",
+        "checkedAt": "2026-11-29",
         "programCount": 221,
         "status": "partial",
         "complete": false
@@ -932,7 +932,7 @@
       {
         "id": "world-auckland-masters",
         "kind": "institution",
-        "checkedAt": "2026-11-28",
+        "checkedAt": "2026-11-29",
         "programCount": 95,
         "status": "partial",
         "complete": false
@@ -948,7 +948,7 @@
       {
         "id": "world-twente-masters",
         "kind": "institution",
-        "checkedAt": "2026-11-28",
+        "checkedAt": "2026-11-29",
         "programCount": 33,
         "status": "partial",
         "complete": false
@@ -956,7 +956,7 @@
       {
         "id": "world-cape-town-humanities-masters",
         "kind": "institution",
-        "checkedAt": "2026-11-28",
+        "checkedAt": "2026-11-29",
         "programCount": 122,
         "status": "partial",
         "complete": false
@@ -964,7 +964,7 @@
       {
         "id": "world-trinity-dublin-masters",
         "kind": "institution",
-        "checkedAt": "2026-11-28",
+        "checkedAt": "2026-11-29",
         "programCount": 136,
         "status": "partial",
         "complete": false
@@ -972,7 +972,7 @@
       {
         "id": "world-lund-masters-index",
         "kind": "institution",
-        "checkedAt": "2026-11-28",
+        "checkedAt": "2026-11-29",
         "programCount": 18,
         "status": "partial",
         "complete": false
@@ -980,7 +980,7 @@
       {
         "id": "world-catholic-chile-masters",
         "kind": "institution",
-        "checkedAt": "2026-11-28",
+        "checkedAt": "2026-11-29",
         "programCount": 9,
         "status": "partial",
         "complete": false
@@ -988,7 +988,7 @@
       {
         "id": "world-bologna-masters",
         "kind": "institution",
-        "checkedAt": "2026-11-28",
+        "checkedAt": "2026-11-29",
         "programCount": 143,
         "status": "partial",
         "complete": false
@@ -996,7 +996,7 @@
       {
         "id": "world-hku-taught-masters",
         "kind": "institution",
-        "checkedAt": "2026-11-28",
+        "checkedAt": "2026-11-29",
         "programCount": 154,
         "status": "partial",
         "complete": false
@@ -1020,7 +1020,7 @@
       {
         "id": "world-sorbonne-science-masters",
         "kind": "institution",
-        "checkedAt": "2026-11-28",
+        "checkedAt": "2026-11-29",
         "programCount": 19,
         "status": "partial",
         "complete": false
@@ -1028,7 +1028,7 @@
       {
         "id": "world-lyon1-masters",
         "kind": "institution",
-        "checkedAt": "2026-11-28",
+        "checkedAt": "2026-11-29",
         "programCount": 54,
         "status": "partial",
         "complete": false
@@ -1535,7 +1535,7 @@
       },
       {
         "countryCode": "IN",
-        "institutionCount": 477,
+        "institutionCount": 478,
         "institutionsWithPrograms": 0,
         "programCount": 0
       },
@@ -1907,7 +1907,7 @@
       },
       {
         "countryCode": "PH",
-        "institutionCount": 118,
+        "institutionCount": 119,
         "institutionsWithPrograms": 0,
         "programCount": 0
       },

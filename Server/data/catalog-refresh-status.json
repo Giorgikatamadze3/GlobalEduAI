@@ -1,38 +1,39 @@
 {
-  "attemptedAt": "2026-11-29T07:22:44.682Z",
+  "attemptedAt": "2026-11-29T20:29:13.153Z",
   "intervalHours": 6,
   "status": "partial",
-  "lastSuccessfulAt": "2026-11-29T07:26:23.061Z",
+  "lastSuccessfulAt": "2026-11-29T20:30:40.607Z",
   "sources": [
     {
       "id": "hipo-universities",
       "status": "checked",
-      "checkedAt": "2026-11-29T07:22:45.366Z"
+      "checkedAt": "2026-11-29T20:29:13.958Z"
     },
     {
       "id": "daad-international-programmes",
-      "status": "checked",
-      "checkedAt": "2026-11-29T07:24:06.313Z"
+      "status": "failed",
+      "previousSnapshotPreserved": true,
+      "reason": "Robots policy unavailable: HTTP 403"
     },
     {
       "id": "university-oslo-masters",
       "status": "checked",
-      "checkedAt": "2026-11-29T07:24:10.682Z"
+      "checkedAt": "2026-11-29T20:29:18.949Z"
     },
     {
       "id": "university-vienna-masters",
       "status": "checked",
-      "checkedAt": "2026-11-29T07:24:14.897Z"
+      "checkedAt": "2026-11-29T20:29:23.219Z"
     },
     {
       "id": "university-uppsala-it-masters",
       "status": "checked",
-      "checkedAt": "2026-11-29T07:24:18.997Z"
+      "checkedAt": "2026-11-29T20:29:27.717Z"
     },
     {
       "id": "university-copenhagen-masters",
       "status": "checked",
-      "checkedAt": "2026-11-29T07:24:22.750Z"
+      "checkedAt": "2026-11-29T20:29:31.527Z"
     },
     {
       "id": "world-boston-masters",
@@ -49,7 +50,7 @@
     {
       "id": "world-wisconsin-masters",
       "status": "checked",
-      "checkedAt": "2026-11-29T07:24:27.108Z"
+      "checkedAt": "2026-11-29T20:29:35.858Z"
     },
     {
       "id": "world-gwu-masters",
@@ -60,17 +61,17 @@
     {
       "id": "world-ubc-masters",
       "status": "checked",
-      "checkedAt": "2026-11-29T07:24:31.720Z"
+      "checkedAt": "2026-11-29T20:29:45.761Z"
     },
     {
       "id": "world-edinburgh-masters",
       "status": "checked",
-      "checkedAt": "2026-11-29T07:24:34.627Z"
+      "checkedAt": "2026-11-29T20:29:48.752Z"
     },
     {
       "id": "world-auckland-masters",
       "status": "checked",
-      "checkedAt": "2026-11-29T07:24:40.111Z"
+      "checkedAt": "2026-11-29T20:29:54.465Z"
     },
     {
       "id": "world-chile-masters",
@@ -81,27 +82,27 @@
     {
       "id": "world-twente-masters",
       "status": "checked",
-      "checkedAt": "2026-11-29T07:24:43.418Z"
+      "checkedAt": "2026-11-29T20:29:58.008Z"
     },
     {
       "id": "world-cape-town-humanities-masters",
       "status": "checked",
-      "checkedAt": "2026-11-29T07:24:47.929Z"
+      "checkedAt": "2026-11-29T20:30:02.322Z"
     },
     {
       "id": "world-trinity-dublin-masters",
       "status": "checked",
-      "checkedAt": "2026-11-29T07:24:51.931Z"
+      "checkedAt": "2026-11-29T20:30:06.322Z"
     },
     {
       "id": "world-lund-masters-index",
       "status": "checked",
-      "checkedAt": "2026-11-29T07:24:54.860Z"
+      "checkedAt": "2026-11-29T20:30:09.115Z"
     },
     {
       "id": "world-catholic-chile-masters",
       "status": "checked",
-      "checkedAt": "2026-11-29T07:24:58.519Z"
+      "checkedAt": "2026-11-29T20:30:12.735Z"
     },
     {
       "id": "world-leiden-masters-index",
@@ -112,31 +113,30 @@
     {
       "id": "world-bologna-masters",
       "status": "checked",
-      "checkedAt": "2026-11-29T07:25:09.463Z"
+      "checkedAt": "2026-11-29T20:30:22.600Z"
     },
     {
       "id": "world-hku-taught-masters",
       "status": "checked",
-      "checkedAt": "2026-11-29T07:25:15.508Z"
+      "checkedAt": "2026-11-29T20:30:28.753Z"
     },
     {
       "id": "world-valencia-masters",
-      "status": "failed",
-      "previousSnapshotPreserved": true,
-      "reason": "No verified source succeeded; previous catalogue preserved."
+      "status": "checked",
+      "checkedAt": "2026-11-29T20:30:33.611Z"
     },
     {
       "id": "world-sorbonne-science-masters",
       "status": "checked",
-      "checkedAt": "2026-11-29T07:26:18.955Z"
+      "checkedAt": "2026-11-29T20:30:36.327Z"
     },
     {
       "id": "world-lyon1-masters",
       "status": "checked",
-      "checkedAt": "2026-11-29T07:26:22.622Z"
+      "checkedAt": "2026-11-29T20:30:40.169Z"
     }
   ],
-  "completedAt": "2026-11-29T07:26:23.061Z",
+  "completedAt": "2026-11-29T20:30:40.607Z",
   "successfulSources": 19,
   "failedSources": 6
 }
