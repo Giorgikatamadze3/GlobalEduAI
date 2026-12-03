@@ -1,9 +1,9 @@
 {
   "sourceId": "university-copenhagen-masters",
-  "checkedAt": "2026-12-02",
+  "checkedAt": "2026-12-03",
   "sourceCoverage": {
     "sourceId": "university-copenhagen-masters",
-    "asOf": "2026-12-02",
+    "asOf": "2026-12-03",
     "listingComplete": true,
     "complete": false,
     "recordsFetched": 12,
@@ -13,7 +13,7 @@
   },
   "import": {
     "sourceId": "university-copenhagen-masters",
-    "checkedAt": "2026-12-02",
+    "checkedAt": "2026-12-03",
     "totalRecords": 12,
     "accepted": 0,
     "updated": 12,
@@ -29,7 +29,7 @@
     "regions": [
       {
         "region": "europe",
-        "programCount": 2930,
+        "programCount": 2934,
         "countriesWithPrograms": 45
       },
       {
@@ -144,7 +144,7 @@
           "countryCode": "DE",
           "institutionCount": 321,
           "institutionsWithPrograms": 115,
-          "programCount": 1669
+          "programCount": 1673
         },
         {
           "countryCode": "DK",
@@ -220,7 +220,7 @@
         },
         {
           "countryCode": "IT",
-          "institutionCount": 93,
+          "institutionCount": 94,
           "institutionsWithPrograms": 2,
           "programCount": 144
         },
@@ -377,11 +377,11 @@
       ],
       "completeness": "partial"
     },
-    "institutionCount": 10277,
+    "institutionCount": 10280,
     "institutionsWithPrograms": 207,
-    "institutionsWithoutPrograms": 10070,
-    "programCount": 4395,
-    "linkedProgramCount": 4395,
+    "institutionsWithoutPrograms": 10073,
+    "programCount": 4399,
+    "linkedProgramCount": 4399,
     "unmatchedProgramCount": 0,
     "coveragePercent": 2.01,
     "sources": [
@@ -389,7 +389,7 @@
         "id": "daad-international-programmes",
         "kind": "official-directory",
         "checkedAt": "2026-10-28",
-        "programCount": 1667,
+        "programCount": 1671,
         "status": "partial",
         "complete": false
       },
@@ -900,7 +900,7 @@
       {
         "id": "world-wisconsin-masters",
         "kind": "institution",
-        "checkedAt": "2026-12-01",
+        "checkedAt": "2026-12-02",
         "programCount": 143,
         "status": "partial",
         "complete": false
@@ -916,7 +916,7 @@
       {
         "id": "world-ubc-masters",
         "kind": "institution",
-        "checkedAt": "2026-12-01",
+        "checkedAt": "2026-12-02",
         "programCount": 215,
         "status": "partial",
         "complete": false
@@ -924,7 +924,7 @@
       {
         "id": "world-edinburgh-masters",
         "kind": "institution",
-        "checkedAt": "2026-12-01",
+        "checkedAt": "2026-12-02",
         "programCount": 221,
         "status": "partial",
         "complete": false
@@ -932,7 +932,7 @@
       {
         "id": "world-auckland-masters",
         "kind": "institution",
-        "checkedAt": "2026-12-01",
+        "checkedAt": "2026-12-02",
         "programCount": 95,
         "status": "partial",
         "complete": false
@@ -948,7 +948,7 @@
       {
         "id": "world-twente-masters",
         "kind": "institution",
-        "checkedAt": "2026-12-01",
+        "checkedAt": "2026-12-02",
         "programCount": 33,
         "status": "partial",
         "complete": false
@@ -956,7 +956,7 @@
       {
         "id": "world-cape-town-humanities-masters",
         "kind": "institution",
-        "checkedAt": "2026-11-30",
+        "checkedAt": "2026-12-02",
         "programCount": 122,
         "status": "partial",
         "complete": false
@@ -964,7 +964,7 @@
       {
         "id": "world-trinity-dublin-masters",
         "kind": "institution",
-        "checkedAt": "2026-12-01",
+        "checkedAt": "2026-12-02",
         "programCount": 136,
         "status": "partial",
         "complete": false
@@ -972,7 +972,7 @@
       {
         "id": "world-lund-masters-index",
         "kind": "institution",
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-12-02",
         "programCount": 18,
         "status": "partial",
         "complete": false
@@ -980,7 +980,7 @@
       {
         "id": "world-catholic-chile-masters",
         "kind": "institution",
-        "checkedAt": "2026-12-01",
+        "checkedAt": "2026-12-02",
         "programCount": 9,
         "status": "partial",
         "complete": false
@@ -988,7 +988,7 @@
       {
         "id": "world-bologna-masters",
         "kind": "institution",
-        "checkedAt": "2026-12-01",
+        "checkedAt": "2026-12-02",
         "programCount": 143,
         "status": "partial",
         "complete": false
@@ -996,7 +996,7 @@
       {
         "id": "world-hku-taught-masters",
         "kind": "institution",
-        "checkedAt": "2026-12-01",
+        "checkedAt": "2026-12-02",
         "programCount": 154,
         "status": "partial",
         "complete": false
@@ -1012,7 +1012,7 @@
       {
         "id": "world-valencia-masters",
         "kind": "institution",
-        "checkedAt": "2026-12-01",
+        "checkedAt": "2026-12-02",
         "programCount": 113,
         "status": "partial",
         "complete": false
@@ -1020,7 +1020,7 @@
       {
         "id": "world-sorbonne-science-masters",
         "kind": "institution",
-        "checkedAt": "2026-12-01",
+        "checkedAt": "2026-12-02",
         "programCount": 19,
         "status": "partial",
         "complete": false
@@ -1028,7 +1028,7 @@
       {
         "id": "world-lyon1-masters",
         "kind": "institution",
-        "checkedAt": "2026-12-01",
+        "checkedAt": "2026-12-02",
         "programCount": 54,
         "status": "partial",
         "complete": false
@@ -1303,7 +1303,7 @@
         "countryCode": "DE",
         "institutionCount": 321,
         "institutionsWithPrograms": 115,
-        "programCount": 1669
+        "programCount": 1673
       },
       {
         "countryCode": "DJ",
@@ -1559,7 +1559,7 @@
       },
       {
         "countryCode": "IT",
-        "institutionCount": 93,
+        "institutionCount": 94,
         "institutionsWithPrograms": 2,
         "programCount": 144
       },
@@ -1661,7 +1661,7 @@
       },
       {
         "countryCode": "LK",
-        "institutionCount": 27,
+        "institutionCount": 29,
         "institutionsWithPrograms": 0,
         "programCount": 0
       },
