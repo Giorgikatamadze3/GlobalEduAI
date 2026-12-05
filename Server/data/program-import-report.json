@@ -16,8 +16,8 @@
     "checkedAt": "2026-12-05",
     "totalRecords": 12,
     "accepted": 0,
-    "updated": 12,
-    "duplicates": 0,
+    "updated": 0,
+    "duplicates": 12,
     "unmatched": 0,
     "ambiguous": 0,
     "invalid": 0,
@@ -29,7 +29,7 @@
     "regions": [
       {
         "region": "europe",
-        "programCount": 2935,
+        "programCount": 2936,
         "countriesWithPrograms": 45
       },
       {
@@ -210,7 +210,7 @@
           "countryCode": "IE",
           "institutionCount": 27,
           "institutionsWithPrograms": 1,
-          "programCount": 136
+          "programCount": 137
         },
         {
           "countryCode": "IS",
@@ -380,8 +380,8 @@
     "institutionCount": 10280,
     "institutionsWithPrograms": 207,
     "institutionsWithoutPrograms": 10073,
-    "programCount": 4400,
-    "linkedProgramCount": 4400,
+    "programCount": 4401,
+    "linkedProgramCount": 4401,
     "unmatchedProgramCount": 0,
     "coveragePercent": 2.01,
     "sources": [
@@ -900,7 +900,7 @@
       {
         "id": "world-wisconsin-masters",
         "kind": "institution",
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "programCount": 143,
         "status": "partial",
         "complete": false
@@ -916,7 +916,7 @@
       {
         "id": "world-ubc-masters",
         "kind": "institution",
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "programCount": 215,
         "status": "partial",
         "complete": false
@@ -924,7 +924,7 @@
       {
         "id": "world-edinburgh-masters",
         "kind": "institution",
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "programCount": 221,
         "status": "partial",
         "complete": false
@@ -932,7 +932,7 @@
       {
         "id": "world-auckland-masters",
         "kind": "institution",
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "programCount": 95,
         "status": "partial",
         "complete": false
@@ -948,7 +948,7 @@
       {
         "id": "world-twente-masters",
         "kind": "institution",
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "programCount": 33,
         "status": "partial",
         "complete": false
@@ -956,7 +956,7 @@
       {
         "id": "world-cape-town-humanities-masters",
         "kind": "institution",
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "programCount": 122,
         "status": "partial",
         "complete": false
@@ -964,8 +964,8 @@
       {
         "id": "world-trinity-dublin-masters",
         "kind": "institution",
-        "checkedAt": "2026-12-04",
-        "programCount": 136,
+        "checkedAt": "2026-12-05",
+        "programCount": 137,
         "status": "partial",
         "complete": false
       },
@@ -988,7 +988,7 @@
       {
         "id": "world-bologna-masters",
         "kind": "institution",
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "programCount": 143,
         "status": "partial",
         "complete": false
@@ -996,7 +996,7 @@
       {
         "id": "world-hku-taught-masters",
         "kind": "institution",
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "programCount": 154,
         "status": "partial",
         "complete": false
@@ -1012,7 +1012,7 @@
       {
         "id": "world-valencia-masters",
         "kind": "institution",
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "programCount": 113,
         "status": "partial",
         "complete": false
@@ -1020,7 +1020,7 @@
       {
         "id": "world-sorbonne-science-masters",
         "kind": "institution",
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "programCount": 20,
         "status": "partial",
         "complete": false
@@ -1028,7 +1028,7 @@
       {
         "id": "world-lyon1-masters",
         "kind": "institution",
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "programCount": 54,
         "status": "partial",
         "complete": false
@@ -1525,7 +1525,7 @@
         "countryCode": "IE",
         "institutionCount": 27,
         "institutionsWithPrograms": 1,
-        "programCount": 136
+        "programCount": 137
       },
       {
         "countryCode": "IL",
