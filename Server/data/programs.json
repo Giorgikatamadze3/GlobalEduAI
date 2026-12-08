@@ -2,7 +2,7 @@
   "metadata": {
     "sourcePolicy": "University pages and explicitly registered authoritative programme directories. Source kind and dated provenance are retained; unpublished attributes remain null.",
     "updatedAt": "2026-12-08",
-    "programCount": 4402,
+    "programCount": 4403,
     "coverageNote": "Official-source programme records from registered catalogues and individually checked university pages. Worldwide and national coverage remain partial; a source listing is not proof of an open admission cycle.",
     "defaultApplicant": "Non-EU/international fee-paying applicant; citizenship/residence exemptions require individual verification.",
     "unknownValuePolicy": "Unverified or applicant-dependent numeric values are null, never zero. No generic GPA conversion, currency conversion, annualisation, scholarship award or recurring-deadline year has been invented.",
@@ -11,7 +11,7 @@
       "regions": [
         {
           "region": "europe",
-          "programCount": 2937,
+          "programCount": 2938,
           "countriesWithPrograms": 45
         },
         {
@@ -126,7 +126,7 @@
             "countryCode": "DE",
             "institutionCount": 321,
             "institutionsWithPrograms": 115,
-            "programCount": 1674
+            "programCount": 1675
           },
           {
             "countryCode": "DK",
@@ -362,8 +362,8 @@
       "institutionCount": 10280,
       "institutionsWithPrograms": 207,
       "institutionsWithoutPrograms": 10073,
-      "programCount": 4402,
-      "linkedProgramCount": 4402,
+      "programCount": 4403,
+      "linkedProgramCount": 4403,
       "unmatchedProgramCount": 0,
       "coveragePercent": 2.01,
       "sources": [
@@ -371,7 +371,7 @@
           "id": "daad-international-programmes",
           "kind": "official-directory",
           "checkedAt": "2026-10-28",
-          "programCount": 1672,
+          "programCount": 1673,
           "status": "partial",
           "complete": false
         },
@@ -1285,7 +1285,7 @@
           "countryCode": "DE",
           "institutionCount": 321,
           "institutionsWithPrograms": 115,
-          "programCount": 1674
+          "programCount": 1675
         },
         {
           "countryCode": "DJ",
@@ -2231,9 +2231,9 @@
         "sourceId": "daad-international-programmes",
         "complete": false,
         "listingComplete": true,
-        "totalReported": 2315,
-        "recordsFetched": 2290,
-        "rawRecordsFetched": 2315,
+        "totalReported": 2316,
+        "recordsFetched": 2291,
+        "rawRecordsFetched": 2316,
         "pagesFetched": 10,
         "maxPages": 50,
         "pageSize": 250,
@@ -2305,8 +2305,8 @@
           "pages": 1,
           "records": 115,
           "accepted": 0,
-          "updated": 115,
-          "duplicates": 0
+          "updated": 4,
+          "duplicates": 111
         },
         {
           "sourceId": "world-boston-masters",
@@ -2332,8 +2332,8 @@
           "pages": 1,
           "records": 143,
           "accepted": 0,
-          "updated": 143,
-          "duplicates": 0
+          "updated": 0,
+          "duplicates": 143
         },
         {
           "sourceId": "world-gwu-masters",
@@ -2350,8 +2350,8 @@
           "pages": 4,
           "records": 219,
           "accepted": 0,
-          "updated": 219,
-          "duplicates": 0
+          "updated": 17,
+          "duplicates": 202
         },
         {
           "sourceId": "world-edinburgh-masters",
@@ -2359,8 +2359,8 @@
           "pages": 1,
           "records": 220,
           "accepted": 0,
-          "updated": 220,
-          "duplicates": 0
+          "updated": 0,
+          "duplicates": 220
         },
         {
           "sourceId": "world-auckland-masters",
@@ -2368,8 +2368,8 @@
           "pages": 1,
           "records": 95,
           "accepted": 0,
-          "updated": 95,
-          "duplicates": 0
+          "updated": 0,
+          "duplicates": 95
         },
         {
           "sourceId": "world-chile-masters",
@@ -2386,8 +2386,8 @@
           "pages": 1,
           "records": 33,
           "accepted": 0,
-          "updated": 33,
-          "duplicates": 0
+          "updated": 0,
+          "duplicates": 33
         },
         {
           "sourceId": "world-cape-town-humanities-masters",
@@ -2395,8 +2395,8 @@
           "pages": 1,
           "records": 122,
           "accepted": 0,
-          "updated": 122,
-          "duplicates": 0
+          "updated": 0,
+          "duplicates": 122
         },
         {
           "sourceId": "world-trinity-dublin-masters",
@@ -2404,8 +2404,8 @@
           "pages": 1,
           "records": 137,
           "accepted": 0,
-          "updated": 137,
-          "duplicates": 0
+          "updated": 0,
+          "duplicates": 137
         },
         {
           "sourceId": "world-lund-masters-index",
@@ -2413,8 +2413,8 @@
           "pages": 1,
           "records": 17,
           "accepted": 0,
-          "updated": 17,
-          "duplicates": 0
+          "updated": 0,
+          "duplicates": 17
         },
         {
           "sourceId": "world-catholic-chile-masters",
@@ -2440,8 +2440,8 @@
           "pages": 1,
           "records": 143,
           "accepted": 0,
-          "updated": 143,
-          "duplicates": 0
+          "updated": 0,
+          "duplicates": 143
         },
         {
           "sourceId": "world-hku-taught-masters",
@@ -2449,8 +2449,8 @@
           "pages": 1,
           "records": 154,
           "accepted": 0,
-          "updated": 154,
-          "duplicates": 0
+          "updated": 2,
+          "duplicates": 152
         },
         {
           "sourceId": "world-strasbourg-masters",
@@ -2463,8 +2463,8 @@
           "pages": 1,
           "records": 18,
           "accepted": 0,
-          "updated": 18,
-          "duplicates": 0
+          "updated": 0,
+          "duplicates": 18
         },
         {
           "sourceId": "world-lyon1-masters",
@@ -2472,8 +2472,8 @@
           "pages": 1,
           "records": 54,
           "accepted": 0,
-          "updated": 54,
-          "duplicates": 0
+          "updated": 0,
+          "duplicates": 54
         }
       ],
       "completeness": "partial"
@@ -58293,7 +58293,7 @@
         "sourceRecordId": "4251",
         "kind": "official-directory",
         "recordUrl": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4251/",
-        "listingSourceUrl": "https://www2.daad.de/deutschland/studienangebote/international-programmes/api/solr/en/search.json?degree%5B%5D=1&degree%5B%5D=2&degree%5B%5D=3&sort=4&display=list&limit=250&offset=1250",
+        "listingSourceUrl": "https://www2.daad.de/deutschland/studienangebote/international-programmes/api/solr/en/search.json?degree%5B%5D=1&degree%5B%5D=2&degree%5B%5D=3&sort=4&display=list&limit=250&offset=1500",
         "checkedAt": "2026-12-08"
       },
       "imports": [
@@ -62583,7 +62583,7 @@
         "sourceRecordId": "8302",
         "kind": "official-directory",
         "recordUrl": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/8302/",
-        "listingSourceUrl": "https://www2.daad.de/deutschland/studienangebote/international-programmes/api/solr/en/search.json?degree%5B%5D=1&degree%5B%5D=2&degree%5B%5D=3&sort=4&display=list&limit=250&offset=750",
+        "listingSourceUrl": "https://www2.daad.de/deutschland/studienangebote/international-programmes/api/solr/en/search.json?degree%5B%5D=1&degree%5B%5D=2&degree%5B%5D=3&sort=4&display=list&limit=250&offset=1000",
         "checkedAt": "2026-12-08"
       },
       "imports": [
@@ -76970,7 +76970,7 @@
         "sourceRecordId": "5364",
         "kind": "official-directory",
         "recordUrl": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/5364/",
-        "listingSourceUrl": "https://www2.daad.de/deutschland/studienangebote/international-programmes/api/solr/en/search.json?degree%5B%5D=1&degree%5B%5D=2&degree%5B%5D=3&sort=4&display=list&limit=250&offset=500",
+        "listingSourceUrl": "https://www2.daad.de/deutschland/studienangebote/international-programmes/api/solr/en/search.json?degree%5B%5D=1&degree%5B%5D=2&degree%5B%5D=3&sort=4&display=list&limit=250&offset=750",
         "checkedAt": "2026-12-08"
       },
       "imports": [
@@ -91304,7 +91304,7 @@
         "sourceRecordId": "4133",
         "kind": "official-directory",
         "recordUrl": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4133/",
-        "listingSourceUrl": "https://www2.daad.de/deutschland/studienangebote/international-programmes/api/solr/en/search.json?degree%5B%5D=1&degree%5B%5D=2&degree%5B%5D=3&sort=4&display=list&limit=250&offset=1750",
+        "listingSourceUrl": "https://www2.daad.de/deutschland/studienangebote/international-programmes/api/solr/en/search.json?degree%5B%5D=1&degree%5B%5D=2&degree%5B%5D=3&sort=4&display=list&limit=250&offset=2000",
         "checkedAt": "2026-12-08"
       },
       "imports": [
@@ -118733,7 +118733,7 @@
         "sourceRecordId": "10558",
         "kind": "official-directory",
         "recordUrl": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/10558/",
-        "listingSourceUrl": "https://www2.daad.de/deutschland/studienangebote/international-programmes/api/solr/en/search.json?degree%5B%5D=1&degree%5B%5D=2&degree%5B%5D=3&sort=4&display=list&limit=250&offset=1500",
+        "listingSourceUrl": "https://www2.daad.de/deutschland/studienangebote/international-programmes/api/solr/en/search.json?degree%5B%5D=1&degree%5B%5D=2&degree%5B%5D=3&sort=4&display=list&limit=250&offset=1750",
         "checkedAt": "2026-12-08"
       },
       "imports": [
@@ -125309,7 +125309,7 @@
         "sourceRecordId": "4204",
         "kind": "official-directory",
         "recordUrl": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4204/",
-        "listingSourceUrl": "https://www2.daad.de/deutschland/studienangebote/international-programmes/api/solr/en/search.json?degree%5B%5D=1&degree%5B%5D=2&degree%5B%5D=3&sort=4&display=list&limit=250&offset=250",
+        "listingSourceUrl": "https://www2.daad.de/deutschland/studienangebote/international-programmes/api/solr/en/search.json?degree%5B%5D=1&degree%5B%5D=2&degree%5B%5D=3&sort=4&display=list&limit=250&offset=500",
         "checkedAt": "2026-12-08"
       },
       "imports": [
@@ -218667,7 +218667,7 @@
       "institutionName": "University of British Columbia",
       "institutionWebsite": "https://ubc.ca/",
       "countryCode": "CA",
-      "title": "Master of Public Health (MPH)",
+      "title": "Population and Public Health Master of Public Health Faculty of Medicine",
       "field": null,
       "category": null,
       "degree": "master",
@@ -297920,13 +297920,21 @@
       "updatedAt": "2026-12-08",
       "provenance": {
         "sourceId": "world-hku-taught-masters",
-        "sourceRecordId": "878a5707-8537-f011-8c4d-6045bd59e228",
+        "sourceRecordId": "6820283f-d2f2-f111-a5ee-6045bd56ead6",
         "kind": "institution",
         "recordUrl": "https://portal.hku.hk/tpg-admissions/programme-listing",
         "listingSourceUrl": "https://portal.hku.hk/tpg-admissions/programme-listing",
         "checkedAt": "2026-12-08"
       },
       "imports": [
+        {
+          "sourceId": "world-hku-taught-masters",
+          "sourceRecordId": "6820283f-d2f2-f111-a5ee-6045bd56ead6",
+          "kind": "institution",
+          "recordUrl": "https://portal.hku.hk/tpg-admissions/programme-listing",
+          "listingSourceUrl": "https://portal.hku.hk/tpg-admissions/programme-listing",
+          "checkedAt": "2026-12-08"
+        },
         {
           "sourceId": "world-hku-taught-masters",
           "sourceRecordId": "878a5707-8537-f011-8c4d-6045bd59e228",
@@ -301472,7 +301480,7 @@
       "updatedAt": "2026-12-08",
       "provenance": {
         "sourceId": "world-hku-taught-masters",
-        "sourceRecordId": "1363fc00-54ab-f111-aaad-6045bd56ead6",
+        "sourceRecordId": "eb0f366c-eef2-f111-a5ee-70a8a501b6dc",
         "kind": "institution",
         "recordUrl": "https://portal.hku.hk/tpg-admissions/programme-listing",
         "listingSourceUrl": "https://portal.hku.hk/tpg-admissions/programme-listing",
@@ -301482,6 +301490,14 @@
         {
           "sourceId": "world-hku-taught-masters",
           "sourceRecordId": "1363fc00-54ab-f111-aaad-6045bd56ead6",
+          "kind": "institution",
+          "recordUrl": "https://portal.hku.hk/tpg-admissions/programme-listing",
+          "listingSourceUrl": "https://portal.hku.hk/tpg-admissions/programme-listing",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "sourceId": "world-hku-taught-masters",
+          "sourceRecordId": "eb0f366c-eef2-f111-a5ee-70a8a501b6dc",
           "kind": "institution",
           "recordUrl": "https://portal.hku.hk/tpg-admissions/programme-listing",
           "listingSourceUrl": "https://portal.hku.hk/tpg-admissions/programme-listing",
@@ -340670,6 +340686,81 @@
           "kind": "official-directory",
           "recordUrl": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/11308/",
           "listingSourceUrl": "https://www2.daad.de/deutschland/studienangebote/international-programmes/api/solr/en/search.json?degree%5B%5D=1&degree%5B%5D=2&degree%5B%5D=3&sort=4&display=list&limit=250&offset=750",
+          "checkedAt": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "program_2fc333bb0c94075c558e51f5",
+      "institutionId": "inst_ec7223234eba176273654835",
+      "institutionName": "Harz University of Applied Sciences",
+      "institutionWebsite": "https://www.hs-harz.de/",
+      "countryCode": "DE",
+      "title": "Business Consulting (MA)",
+      "field": "business",
+      "category": "business",
+      "degree": "master",
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "mode": null,
+      "durationMonths": null,
+      "programUrl": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/11310/",
+      "subject": "Business Administration",
+      "city": "Wernigerode",
+      "sourceLanguages": [
+        "English"
+      ],
+      "tuition": {
+        "amount": null,
+        "currency": null,
+        "period": null,
+        "applicantScope": null,
+        "note": ""
+      },
+      "funding": {
+        "fullFunding": null,
+        "scholarships": []
+      },
+      "requirements": {
+        "gpaMinPercent": null,
+        "languageLevel": null,
+        "languageTest": null,
+        "experienceYears": null,
+        "note": ""
+      },
+      "deadline": {
+        "date": null,
+        "cycle": null,
+        "note": ""
+      },
+      "sources": [
+        {
+          "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/11310/",
+          "label": "DAAD International Programmes in Germany",
+          "checkedAt": "2026-12-08",
+          "kind": "official-directory",
+          "sourceId": "daad-international-programmes"
+        }
+      ],
+      "verificationStatus": "official-directory",
+      "updatedAt": "2026-12-08",
+      "provenance": {
+        "sourceId": "daad-international-programmes",
+        "sourceRecordId": "11310",
+        "kind": "official-directory",
+        "recordUrl": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/11310/",
+        "listingSourceUrl": "https://www2.daad.de/deutschland/studienangebote/international-programmes/api/solr/en/search.json?degree%5B%5D=1&degree%5B%5D=2&degree%5B%5D=3&sort=4&display=list&limit=250&offset=250",
+        "checkedAt": "2026-12-08"
+      },
+      "imports": [
+        {
+          "sourceId": "daad-international-programmes",
+          "sourceRecordId": "11310",
+          "kind": "official-directory",
+          "recordUrl": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/11310/",
+          "listingSourceUrl": "https://www2.daad.de/deutschland/studienangebote/international-programmes/api/solr/en/search.json?degree%5B%5D=1&degree%5B%5D=2&degree%5B%5D=3&sort=4&display=list&limit=250&offset=250",
           "checkedAt": "2026-12-08"
         }
       ]
