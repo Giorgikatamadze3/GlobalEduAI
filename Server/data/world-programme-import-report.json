@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-09",
+  "checkedAt": "2026-12-10",
   "total": 4405,
   "coverage": "partial",
   "reports": [
@@ -71,8 +71,8 @@
       "countryCode": "NZ",
       "pages": 1,
       "records": 96,
-      "accepted": 1,
-      "updated": 95,
+      "accepted": 0,
+      "updated": 96,
       "duplicates": 0
     },
     {
@@ -152,8 +152,8 @@
       "countryCode": "HK",
       "pages": 1,
       "records": 155,
-      "accepted": 1,
-      "updated": 154,
+      "accepted": 0,
+      "updated": 155,
       "duplicates": 0
     },
     {

@@ -1,9 +1,9 @@
 {
   "sourceId": "university-copenhagen-masters",
-  "checkedAt": "2026-12-09",
+  "checkedAt": "2026-12-10",
   "sourceCoverage": {
     "sourceId": "university-copenhagen-masters",
-    "asOf": "2026-12-09",
+    "asOf": "2026-12-10",
     "listingComplete": true,
     "complete": false,
     "recordsFetched": 12,
@@ -13,7 +13,7 @@
   },
   "import": {
     "sourceId": "university-copenhagen-masters",
-    "checkedAt": "2026-12-09",
+    "checkedAt": "2026-12-10",
     "totalRecords": 12,
     "accepted": 0,
     "updated": 12,
@@ -44,7 +44,7 @@
       },
       {
         "region": "asia",
-        "programCount": 166,
+        "programCount": 167,
         "countriesWithPrograms": 9
       },
       {
@@ -54,7 +54,7 @@
       },
       {
         "region": "oceania",
-        "programCount": 95,
+        "programCount": 96,
         "countriesWithPrograms": 1
       },
       {
@@ -380,8 +380,8 @@
     "institutionCount": 10280,
     "institutionsWithPrograms": 207,
     "institutionsWithoutPrograms": 10073,
-    "programCount": 4403,
-    "linkedProgramCount": 4403,
+    "programCount": 4405,
+    "linkedProgramCount": 4405,
     "unmatchedProgramCount": 0,
     "coveragePercent": 2.01,
     "sources": [
@@ -900,7 +900,7 @@
       {
         "id": "world-wisconsin-masters",
         "kind": "institution",
-        "checkedAt": "2026-12-08",
+        "checkedAt": "2026-12-09",
         "programCount": 143,
         "status": "partial",
         "complete": false
@@ -916,7 +916,7 @@
       {
         "id": "world-ubc-masters",
         "kind": "institution",
-        "checkedAt": "2026-12-08",
+        "checkedAt": "2026-12-09",
         "programCount": 215,
         "status": "partial",
         "complete": false
@@ -924,7 +924,7 @@
       {
         "id": "world-edinburgh-masters",
         "kind": "institution",
-        "checkedAt": "2026-12-08",
+        "checkedAt": "2026-12-09",
         "programCount": 221,
         "status": "partial",
         "complete": false
@@ -932,8 +932,8 @@
       {
         "id": "world-auckland-masters",
         "kind": "institution",
-        "checkedAt": "2026-12-08",
-        "programCount": 95,
+        "checkedAt": "2026-12-09",
+        "programCount": 96,
         "status": "partial",
         "complete": false
       },
@@ -948,7 +948,7 @@
       {
         "id": "world-twente-masters",
         "kind": "institution",
-        "checkedAt": "2026-12-08",
+        "checkedAt": "2026-12-09",
         "programCount": 33,
         "status": "partial",
         "complete": false
@@ -956,7 +956,7 @@
       {
         "id": "world-cape-town-humanities-masters",
         "kind": "institution",
-        "checkedAt": "2026-12-08",
+        "checkedAt": "2026-12-09",
         "programCount": 122,
         "status": "partial",
         "complete": false
@@ -964,7 +964,7 @@
       {
         "id": "world-trinity-dublin-masters",
         "kind": "institution",
-        "checkedAt": "2026-12-08",
+        "checkedAt": "2026-12-09",
         "programCount": 137,
         "status": "partial",
         "complete": false
@@ -972,7 +972,7 @@
       {
         "id": "world-lund-masters-index",
         "kind": "institution",
-        "checkedAt": "2026-12-08",
+        "checkedAt": "2026-12-09",
         "programCount": 18,
         "status": "partial",
         "complete": false
@@ -988,7 +988,7 @@
       {
         "id": "world-bologna-masters",
         "kind": "institution",
-        "checkedAt": "2026-12-08",
+        "checkedAt": "2026-12-09",
         "programCount": 143,
         "status": "partial",
         "complete": false
@@ -996,8 +996,8 @@
       {
         "id": "world-hku-taught-masters",
         "kind": "institution",
-        "checkedAt": "2026-12-08",
-        "programCount": 154,
+        "checkedAt": "2026-12-09",
+        "programCount": 155,
         "status": "partial",
         "complete": false
       },
@@ -1012,7 +1012,7 @@
       {
         "id": "world-valencia-masters",
         "kind": "institution",
-        "checkedAt": "2026-12-08",
+        "checkedAt": "2026-12-09",
         "programCount": 113,
         "status": "partial",
         "complete": false
@@ -1020,7 +1020,7 @@
       {
         "id": "world-sorbonne-science-masters",
         "kind": "institution",
-        "checkedAt": "2026-12-08",
+        "checkedAt": "2026-12-09",
         "programCount": 20,
         "status": "partial",
         "complete": false
@@ -1028,7 +1028,7 @@
       {
         "id": "world-lyon1-masters",
         "kind": "institution",
-        "checkedAt": "2026-12-08",
+        "checkedAt": "2026-12-09",
         "programCount": 54,
         "status": "partial",
         "complete": false
@@ -1489,7 +1489,7 @@
         "countryCode": "HK",
         "institutionCount": 15,
         "institutionsWithPrograms": 2,
-        "programCount": 156
+        "programCount": 157
       },
       {
         "countryCode": "HN",
@@ -1873,7 +1873,7 @@
         "countryCode": "NZ",
         "institutionCount": 12,
         "institutionsWithPrograms": 1,
-        "programCount": 95
+        "programCount": 96
       },
       {
         "countryCode": "OM",
