@@ -2305,8 +2305,8 @@
           "pages": 1,
           "records": 115,
           "accepted": 0,
-          "updated": 115,
-          "duplicates": 0
+          "updated": 4,
+          "duplicates": 111
         },
         {
           "sourceId": "world-boston-masters",
@@ -2332,8 +2332,8 @@
           "pages": 1,
           "records": 143,
           "accepted": 0,
-          "updated": 143,
-          "duplicates": 0
+          "updated": 0,
+          "duplicates": 143
         },
         {
           "sourceId": "world-gwu-masters",
@@ -2350,8 +2350,8 @@
           "pages": 4,
           "records": 219,
           "accepted": 0,
-          "updated": 219,
-          "duplicates": 0
+          "updated": 16,
+          "duplicates": 203
         },
         {
           "sourceId": "world-edinburgh-masters",
@@ -2359,8 +2359,8 @@
           "pages": 1,
           "records": 220,
           "accepted": 0,
-          "updated": 220,
-          "duplicates": 0
+          "updated": 0,
+          "duplicates": 220
         },
         {
           "sourceId": "world-auckland-masters",
@@ -2368,8 +2368,8 @@
           "pages": 1,
           "records": 96,
           "accepted": 0,
-          "updated": 96,
-          "duplicates": 0
+          "updated": 0,
+          "duplicates": 96
         },
         {
           "sourceId": "world-chile-masters",
@@ -2386,8 +2386,8 @@
           "pages": 1,
           "records": 33,
           "accepted": 0,
-          "updated": 33,
-          "duplicates": 0
+          "updated": 0,
+          "duplicates": 33
         },
         {
           "sourceId": "world-cape-town-humanities-masters",
@@ -2395,8 +2395,8 @@
           "pages": 1,
           "records": 122,
           "accepted": 0,
-          "updated": 122,
-          "duplicates": 0
+          "updated": 0,
+          "duplicates": 122
         },
         {
           "sourceId": "world-trinity-dublin-masters",
@@ -2404,8 +2404,8 @@
           "pages": 1,
           "records": 137,
           "accepted": 0,
-          "updated": 137,
-          "duplicates": 0
+          "updated": 0,
+          "duplicates": 137
         },
         {
           "sourceId": "world-lund-masters-index",
@@ -2413,8 +2413,8 @@
           "pages": 1,
           "records": 17,
           "accepted": 0,
-          "updated": 17,
-          "duplicates": 0
+          "updated": 0,
+          "duplicates": 17
         },
         {
           "sourceId": "world-catholic-chile-masters",
@@ -2440,8 +2440,8 @@
           "pages": 1,
           "records": 143,
           "accepted": 0,
-          "updated": 143,
-          "duplicates": 0
+          "updated": 0,
+          "duplicates": 143
         },
         {
           "sourceId": "world-hku-taught-masters",
@@ -2449,8 +2449,8 @@
           "pages": 1,
           "records": 155,
           "accepted": 0,
-          "updated": 155,
-          "duplicates": 0
+          "updated": 1,
+          "duplicates": 154
         },
         {
           "sourceId": "world-strasbourg-masters",
@@ -2463,8 +2463,8 @@
           "pages": 1,
           "records": 18,
           "accepted": 0,
-          "updated": 18,
-          "duplicates": 0
+          "updated": 0,
+          "duplicates": 18
         },
         {
           "sourceId": "world-lyon1-masters",
@@ -2472,8 +2472,8 @@
           "pages": 1,
           "records": 54,
           "accepted": 0,
-          "updated": 54,
-          "duplicates": 0
+          "updated": 0,
+          "duplicates": 54
         }
       ],
       "completeness": "partial"
@@ -340928,7 +340928,7 @@
       "updatedAt": "2026-12-10",
       "provenance": {
         "sourceId": "world-hku-taught-masters",
-        "sourceRecordId": "6c37b339-96e1-f111-84ea-70a8a5045ccd",
+        "sourceRecordId": "f31ff304-80f4-f111-a5ee-70a8a5045ccd",
         "kind": "institution",
         "recordUrl": "https://portal.hku.hk/tpg-admissions/programme-listing",
         "listingSourceUrl": "https://portal.hku.hk/tpg-admissions/programme-listing",
@@ -340938,6 +340938,14 @@
         {
           "sourceId": "world-hku-taught-masters",
           "sourceRecordId": "6c37b339-96e1-f111-84ea-70a8a5045ccd",
+          "kind": "institution",
+          "recordUrl": "https://portal.hku.hk/tpg-admissions/programme-listing",
+          "listingSourceUrl": "https://portal.hku.hk/tpg-admissions/programme-listing",
+          "checkedAt": "2026-12-10"
+        },
+        {
+          "sourceId": "world-hku-taught-masters",
+          "sourceRecordId": "f31ff304-80f4-f111-a5ee-70a8a5045ccd",
           "kind": "institution",
           "recordUrl": "https://portal.hku.hk/tpg-admissions/programme-listing",
           "listingSourceUrl": "https://portal.hku.hk/tpg-admissions/programme-listing",
