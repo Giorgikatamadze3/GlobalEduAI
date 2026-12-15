@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-14",
+  "checkedAt": "2026-12-15",
   "total": 4405,
   "coverage": "partial",
   "reports": [
@@ -52,9 +52,9 @@
       "sourceId": "world-ubc-masters",
       "countryCode": "CA",
       "pages": 4,
-      "records": 218,
+      "records": 219,
       "accepted": 0,
-      "updated": 218,
+      "updated": 219,
       "duplicates": 0
     },
     {
