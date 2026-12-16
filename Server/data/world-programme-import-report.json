@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-15",
-  "total": 4405,
+  "checkedAt": "2026-12-16",
+  "total": 4406,
   "coverage": "partial",
   "reports": [
     {
@@ -52,9 +52,9 @@
       "sourceId": "world-ubc-masters",
       "countryCode": "CA",
       "pages": 4,
-      "records": 219,
+      "records": 218,
       "accepted": 0,
-      "updated": 219,
+      "updated": 218,
       "duplicates": 0
     },
     {
@@ -115,8 +115,8 @@
       "sourceId": "world-lund-masters-index",
       "countryCode": "SE",
       "pages": 1,
-      "records": 17,
-      "accepted": 0,
+      "records": 18,
+      "accepted": 1,
       "updated": 17,
       "duplicates": 0
     },
