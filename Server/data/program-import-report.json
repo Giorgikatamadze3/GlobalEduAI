@@ -44,7 +44,7 @@
       },
       {
         "region": "asia",
-        "programCount": 167,
+        "programCount": 168,
         "countriesWithPrograms": 9
       },
       {
@@ -380,8 +380,8 @@
     "institutionCount": 10280,
     "institutionsWithPrograms": 207,
     "institutionsWithoutPrograms": 10073,
-    "programCount": 4407,
-    "linkedProgramCount": 4407,
+    "programCount": 4408,
+    "linkedProgramCount": 4408,
     "unmatchedProgramCount": 0,
     "coveragePercent": 2.01,
     "sources": [
@@ -997,7 +997,7 @@
         "id": "world-hku-taught-masters",
         "kind": "institution",
         "checkedAt": "2026-12-17",
-        "programCount": 155,
+        "programCount": 156,
         "status": "partial",
         "complete": false
       },
@@ -1489,7 +1489,7 @@
         "countryCode": "HK",
         "institutionCount": 15,
         "institutionsWithPrograms": 2,
-        "programCount": 157
+        "programCount": 158
       },
       {
         "countryCode": "HN",
