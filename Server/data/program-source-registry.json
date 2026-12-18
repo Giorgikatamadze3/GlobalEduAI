@@ -1659,7 +1659,7 @@
         "allowed": true,
         "scope": "Wildcard robots rules checked for configured catalogue path; no licence is implied."
       },
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "kind": "institution",
       "enabled": true,
       "adapter": "world-official-index",
@@ -1729,7 +1729,7 @@
         "allowed": true,
         "scope": "Catalogue path checked against published wildcard rules; factual titles and links only."
       },
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "kind": "institution",
       "enabled": true,
       "adapter": "world-official-index",
