@@ -1,41 +1,39 @@
 {
-  "attemptedAt": "2026-12-19T21:15:07.451Z",
+  "attemptedAt": "2026-12-20T04:55:58.314Z",
   "intervalHours": 6,
   "status": "partial",
-  "lastSuccessfulAt": "2026-12-19T21:16:27.347Z",
+  "lastSuccessfulAt": "2026-12-20T04:57:09.760Z",
   "sources": [
     {
       "id": "hipo-universities",
       "status": "checked",
-      "checkedAt": "2026-12-19T21:15:08.198Z"
+      "checkedAt": "2026-12-20T04:55:58.852Z"
     },
     {
       "id": "daad-international-programmes",
       "status": "failed",
       "previousSnapshotPreserved": true,
-      "reason": "fetch failed"
+      "reason": "Robots policy unavailable: HTTP 503"
     },
     {
       "id": "university-oslo-masters",
-      "status": "failed",
-      "previousSnapshotPreserved": true,
-      "reason": "Robots policy unavailable: HTTP 403"
+      "status": "checked",
+      "checkedAt": "2026-12-20T04:56:02.292Z"
     },
     {
       "id": "university-vienna-masters",
       "status": "checked",
-      "checkedAt": "2026-12-19T21:15:23.806Z"
+      "checkedAt": "2026-12-20T04:56:05.030Z"
     },
     {
       "id": "university-uppsala-it-masters",
-      "status": "failed",
-      "previousSnapshotPreserved": true,
-      "reason": "fetch failed"
+      "status": "checked",
+      "checkedAt": "2026-12-20T04:56:07.996Z"
     },
     {
       "id": "university-copenhagen-masters",
       "status": "checked",
-      "checkedAt": "2026-12-19T21:15:26.694Z"
+      "checkedAt": "2026-12-20T04:56:10.050Z"
     },
     {
       "id": "world-boston-masters",
@@ -52,7 +50,7 @@
     {
       "id": "world-wisconsin-masters",
       "status": "checked",
-      "checkedAt": "2026-12-19T21:15:30.357Z"
+      "checkedAt": "2026-12-20T04:56:13.191Z"
     },
     {
       "id": "world-gwu-masters",
@@ -63,17 +61,17 @@
     {
       "id": "world-ubc-masters",
       "status": "checked",
-      "checkedAt": "2026-12-19T21:15:33.227Z"
+      "checkedAt": "2026-12-20T04:56:37.324Z"
     },
     {
       "id": "world-edinburgh-masters",
       "status": "checked",
-      "checkedAt": "2026-12-19T21:15:35.605Z"
+      "checkedAt": "2026-12-20T04:56:39.116Z"
     },
     {
       "id": "world-auckland-masters",
       "status": "checked",
-      "checkedAt": "2026-12-19T21:15:38.110Z"
+      "checkedAt": "2026-12-20T04:56:41.280Z"
     },
     {
       "id": "world-chile-masters",
@@ -84,22 +82,22 @@
     {
       "id": "world-twente-masters",
       "status": "checked",
-      "checkedAt": "2026-12-19T21:15:41.648Z"
+      "checkedAt": "2026-12-20T04:56:43.656Z"
     },
     {
       "id": "world-cape-town-humanities-masters",
       "status": "checked",
-      "checkedAt": "2026-12-19T21:15:46.451Z"
+      "checkedAt": "2026-12-20T04:56:46.293Z"
     },
     {
       "id": "world-trinity-dublin-masters",
       "status": "checked",
-      "checkedAt": "2026-12-19T21:15:50.522Z"
+      "checkedAt": "2026-12-20T04:56:49.132Z"
     },
     {
       "id": "world-lund-masters-index",
       "status": "checked",
-      "checkedAt": "2026-12-19T21:15:53.406Z"
+      "checkedAt": "2026-12-20T04:56:51.110Z"
     },
     {
       "id": "world-catholic-chile-masters",
@@ -116,30 +114,30 @@
     {
       "id": "world-bologna-masters",
       "status": "checked",
-      "checkedAt": "2026-12-19T21:16:03.846Z"
+      "checkedAt": "2026-12-20T04:56:57.193Z"
     },
     {
       "id": "world-hku-taught-masters",
       "status": "checked",
-      "checkedAt": "2026-12-19T21:16:08.508Z"
+      "checkedAt": "2026-12-20T04:57:02.430Z"
     },
     {
       "id": "world-valencia-masters",
       "status": "checked",
-      "checkedAt": "2026-12-19T21:16:11.600Z"
+      "checkedAt": "2026-12-20T04:57:04.927Z"
     },
     {
       "id": "world-sorbonne-science-masters",
       "status": "checked",
-      "checkedAt": "2026-12-19T21:16:23.539Z"
+      "checkedAt": "2026-12-20T04:57:06.740Z"
     },
     {
       "id": "world-lyon1-masters",
       "status": "checked",
-      "checkedAt": "2026-12-19T21:16:27.043Z"
+      "checkedAt": "2026-12-20T04:57:09.430Z"
     }
   ],
-  "completedAt": "2026-12-19T21:16:27.347Z",
-  "successfulSources": 16,
-  "failedSources": 9
+  "completedAt": "2026-12-20T04:57:09.760Z",
+  "successfulSources": 18,
+  "failedSources": 7
 }
