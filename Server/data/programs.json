@@ -938,7 +938,7 @@
         {
           "id": "world-cape-town-humanities-masters",
           "kind": "institution",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "programCount": 122,
           "status": "partial",
           "complete": false
@@ -2305,8 +2305,8 @@
           "pages": 1,
           "records": 115,
           "accepted": 0,
-          "updated": 115,
-          "duplicates": 0
+          "updated": 4,
+          "duplicates": 111
         },
         {
           "sourceId": "world-boston-masters",
@@ -2332,8 +2332,8 @@
           "pages": 1,
           "records": 143,
           "accepted": 0,
-          "updated": 143,
-          "duplicates": 0
+          "updated": 0,
+          "duplicates": 143
         },
         {
           "sourceId": "world-gwu-masters",
@@ -2348,10 +2348,10 @@
           "sourceId": "world-ubc-masters",
           "countryCode": "CA",
           "pages": 4,
-          "records": 218,
+          "records": 220,
           "accepted": 0,
-          "updated": 218,
-          "duplicates": 0
+          "updated": 18,
+          "duplicates": 202
         },
         {
           "sourceId": "world-edinburgh-masters",
@@ -2359,8 +2359,8 @@
           "pages": 1,
           "records": 220,
           "accepted": 0,
-          "updated": 220,
-          "duplicates": 0
+          "updated": 0,
+          "duplicates": 220
         },
         {
           "sourceId": "world-auckland-masters",
@@ -2368,8 +2368,8 @@
           "pages": 1,
           "records": 96,
           "accepted": 0,
-          "updated": 96,
-          "duplicates": 0
+          "updated": 0,
+          "duplicates": 96
         },
         {
           "sourceId": "world-chile-masters",
@@ -2386,8 +2386,8 @@
           "pages": 1,
           "records": 33,
           "accepted": 0,
-          "updated": 33,
-          "duplicates": 0
+          "updated": 0,
+          "duplicates": 33
         },
         {
           "sourceId": "world-cape-town-humanities-masters",
@@ -2395,8 +2395,8 @@
           "pages": 1,
           "records": 122,
           "accepted": 0,
-          "updated": 0,
-          "duplicates": 122
+          "updated": 122,
+          "duplicates": 0
         },
         {
           "sourceId": "world-trinity-dublin-masters",
@@ -2404,8 +2404,8 @@
           "pages": 1,
           "records": 137,
           "accepted": 0,
-          "updated": 137,
-          "duplicates": 0
+          "updated": 0,
+          "duplicates": 137
         },
         {
           "sourceId": "world-lund-masters-index",
@@ -2413,8 +2413,8 @@
           "pages": 1,
           "records": 19,
           "accepted": 0,
-          "updated": 19,
-          "duplicates": 0
+          "updated": 0,
+          "duplicates": 19
         },
         {
           "sourceId": "world-catholic-chile-masters",
@@ -2440,8 +2440,8 @@
           "pages": 1,
           "records": 143,
           "accepted": 0,
-          "updated": 143,
-          "duplicates": 0
+          "updated": 0,
+          "duplicates": 143
         },
         {
           "sourceId": "world-hku-taught-masters",
@@ -2449,8 +2449,8 @@
           "pages": 1,
           "records": 156,
           "accepted": 0,
-          "updated": 156,
-          "duplicates": 0
+          "updated": 2,
+          "duplicates": 154
         },
         {
           "sourceId": "world-strasbourg-masters",
@@ -2463,8 +2463,8 @@
           "pages": 1,
           "records": 18,
           "accepted": 0,
-          "updated": 18,
-          "duplicates": 0
+          "updated": 0,
+          "duplicates": 18
         },
         {
           "sourceId": "world-lyon1-masters",
@@ -2472,8 +2472,8 @@
           "pages": 1,
           "records": 54,
           "accepted": 0,
-          "updated": 54,
-          "duplicates": 0
+          "updated": 0,
+          "duplicates": 54
         }
       ],
       "completeness": "partial"
@@ -208568,7 +208568,7 @@
         {
           "url": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs",
           "label": "University of British Columbia — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-ubc-masters"
         }
@@ -208590,7 +208590,7 @@
           "kind": "institution",
           "recordUrl": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs",
           "listingSourceUrl": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         },
         {
           "sourceId": "world-ubc-masters",
@@ -218667,7 +218667,7 @@
       "institutionName": "University of British Columbia",
       "institutionWebsite": "https://ubc.ca/",
       "countryCode": "CA",
-      "title": "Population and Public Health Master of Public Health Faculty of Medicine",
+      "title": "Master of Public Health (MPH)",
       "field": null,
       "category": null,
       "degree": "master",
@@ -218720,7 +218720,7 @@
         {
           "url": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs?page=3",
           "label": "University of British Columbia — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-ubc-masters"
         }
@@ -218731,8 +218731,8 @@
         "sourceId": "world-ubc-masters",
         "sourceRecordId": "/prospective-students/graduate-degree-programs/master-of-public-health",
         "kind": "institution",
-        "recordUrl": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs?page=2",
-        "listingSourceUrl": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs?page=2",
+        "recordUrl": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs?page=3",
+        "listingSourceUrl": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs?page=3",
         "checkedAt": "2026-12-21"
       },
       "imports": [
@@ -218750,7 +218750,7 @@
           "kind": "institution",
           "recordUrl": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs?page=3",
           "listingSourceUrl": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs?page=3",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -258907,20 +258907,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM006SWK07",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -258929,7 +258929,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -258979,20 +258979,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM005EGS03",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -259001,7 +259001,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -259051,20 +259051,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM007FAM02",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -259073,7 +259073,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -259123,20 +259123,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM007SLL05",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -259145,7 +259145,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -259195,20 +259195,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM005SWK04",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -259217,7 +259217,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -259267,20 +259267,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM007SLL22",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -259289,7 +259289,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -259339,20 +259339,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM008TDP12",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -259361,7 +259361,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -259411,20 +259411,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM007SLL13",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -259433,7 +259433,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -259483,20 +259483,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM005ECO01",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -259505,7 +259505,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -259555,20 +259555,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM006ANS01",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -259577,7 +259577,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -259627,20 +259627,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM006SWK03",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -259649,7 +259649,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -259699,20 +259699,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM007ASL02",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -259721,7 +259721,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -259771,20 +259771,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM008FAM15",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -259793,7 +259793,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -259843,20 +259843,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM041PHI03",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -259865,7 +259865,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -259915,20 +259915,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM003PBL03",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -259937,7 +259937,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -259987,20 +259987,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM006ECO01",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -260009,7 +260009,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -260059,20 +260059,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM008HST01",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -260081,7 +260081,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -260131,20 +260131,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM007FAM08",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -260153,7 +260153,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -260203,20 +260203,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM041ANS03",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -260225,7 +260225,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -260275,20 +260275,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM008ECO12",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -260297,7 +260297,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -260347,20 +260347,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM044PSY04",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -260369,7 +260369,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -260419,20 +260419,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM042EDN02",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -260441,7 +260441,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -260491,20 +260491,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM007SLL16",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -260513,7 +260513,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -260563,20 +260563,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM014MUZ21",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -260585,7 +260585,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -260635,20 +260635,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM006SOC02",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -260657,7 +260657,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -260707,20 +260707,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM042EDN08",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -260729,7 +260729,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -260779,20 +260779,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM041SOC07",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -260801,7 +260801,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -260851,20 +260851,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM007HST01",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -260873,7 +260873,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -260923,20 +260923,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM007SLL03",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -260945,7 +260945,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -260995,20 +260995,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM007SLL10",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -261017,7 +261017,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -261067,20 +261067,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM005SOC02",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -261089,7 +261089,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -261139,20 +261139,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM014MUZ11",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -261161,7 +261161,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -261211,20 +261211,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM003REL01",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -261233,7 +261233,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -261283,20 +261283,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM008FAM03",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -261305,7 +261305,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -261355,20 +261355,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM008POL09",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -261377,7 +261377,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -261427,20 +261427,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM007FIN02",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -261449,7 +261449,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -261499,20 +261499,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM007SOC01",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -261521,7 +261521,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -261571,20 +261571,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM006REL02",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -261593,7 +261593,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -261643,20 +261643,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM042EDN34",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -261665,7 +261665,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -261715,20 +261715,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM006POL09",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -261737,7 +261737,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -261787,20 +261787,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM008PSY03",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -261809,7 +261809,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -261859,20 +261859,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM005REL02",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -261881,7 +261881,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -261931,20 +261931,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM005PHI01",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -261953,7 +261953,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -262003,20 +262003,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM007PHI01",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -262025,7 +262025,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -262075,20 +262075,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM014MUZ05",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -262097,7 +262097,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -262147,20 +262147,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM010FIN01",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -262169,7 +262169,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -262219,20 +262219,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM008SOC02",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -262241,7 +262241,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -262291,20 +262291,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM006ECO12",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -262313,7 +262313,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -262363,20 +262363,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM006FAM04",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -262385,7 +262385,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -262435,20 +262435,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM041LIS04",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -262457,7 +262457,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -262507,20 +262507,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM008SOC01",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -262529,7 +262529,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -262579,20 +262579,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM007ANS01",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -262601,7 +262601,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -262651,20 +262651,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM007SLL17",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -262673,7 +262673,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -262723,20 +262723,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM007SLL08",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -262745,7 +262745,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -262795,20 +262795,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM007SLL01",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -262817,7 +262817,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -262867,20 +262867,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM003POL01",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -262889,7 +262889,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -262939,20 +262939,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM048MUZ20",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -262961,7 +262961,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -263011,20 +263011,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM005POL01",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -263033,7 +263033,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -263083,20 +263083,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM041ASL01",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -263105,7 +263105,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -263155,20 +263155,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM005ASL01",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -263177,7 +263177,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -263227,20 +263227,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM007ECO01",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -263249,7 +263249,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -263299,20 +263299,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM006SOC01",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -263321,7 +263321,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -263371,20 +263371,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM008REL02",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -263393,7 +263393,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -263443,20 +263443,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM042EDN03",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -263465,7 +263465,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -263515,20 +263515,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM005ANS01",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -263537,7 +263537,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -263587,20 +263587,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM041SOC05",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -263609,7 +263609,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -263659,20 +263659,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM005AFS01",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -263681,7 +263681,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -263731,20 +263731,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM012EDN01",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -263753,7 +263753,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -263803,20 +263803,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM005SWK02",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -263825,7 +263825,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -263875,20 +263875,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM011FIN01",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -263897,7 +263897,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -263947,20 +263947,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM005SWK03",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -263969,7 +263969,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -264019,20 +264019,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM007SOC02",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -264041,7 +264041,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -264091,20 +264091,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM008FAM12",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -264113,7 +264113,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -264163,20 +264163,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM008FAM04",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -264185,7 +264185,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -264235,20 +264235,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM008POL03",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -264257,7 +264257,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -264307,20 +264307,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM041ASL03",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -264329,7 +264329,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -264379,20 +264379,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM007REL02",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -264401,7 +264401,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -264451,20 +264451,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM007EGS03",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -264473,7 +264473,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -264523,20 +264523,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM006SWK08",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -264545,7 +264545,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -264595,20 +264595,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM008TDP13",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -264617,7 +264617,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -264667,20 +264667,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM042EDN39",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -264689,7 +264689,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -264739,20 +264739,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM005PBL03",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -264761,7 +264761,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -264811,20 +264811,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM007FIN05",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -264833,7 +264833,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -264883,20 +264883,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM042EDN07",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -264905,7 +264905,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -264955,20 +264955,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM003FIN01",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -264977,7 +264977,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -265027,20 +265027,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM013LIS02",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -265049,7 +265049,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -265099,20 +265099,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM042EDN23",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -265121,7 +265121,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -265171,20 +265171,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM006SOC04",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -265193,7 +265193,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -265243,20 +265243,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM007TDP03",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -265265,7 +265265,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -265315,20 +265315,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM041POL06",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -265337,7 +265337,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -265387,20 +265387,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM006AFS02",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -265409,7 +265409,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -265459,20 +265459,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM008ELL10",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -265481,7 +265481,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -265531,20 +265531,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM008PSY02",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -265553,7 +265553,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -265603,20 +265603,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM041ANS02",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -265625,7 +265625,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -265675,20 +265675,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM003ASL01",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -265697,7 +265697,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -265747,20 +265747,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM014MUZ22",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -265769,7 +265769,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -265819,20 +265819,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM041DOH09",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -265841,7 +265841,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -265891,20 +265891,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM006POL03",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -265913,7 +265913,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -265963,20 +265963,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM008ANS01",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -265985,7 +265985,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -266035,20 +266035,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM008FAM01",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -266057,7 +266057,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -266107,20 +266107,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM006PHI01",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -266129,7 +266129,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -266179,20 +266179,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM007SLL02",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -266201,7 +266201,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -266251,20 +266251,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM005PSY01",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -266273,7 +266273,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -266323,20 +266323,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM005SOC01",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -266345,7 +266345,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -266395,20 +266395,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM003SOC01",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -266417,7 +266417,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -266467,20 +266467,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM042EDN20",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -266489,7 +266489,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -266539,20 +266539,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM008SLL23",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -266561,7 +266561,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -266611,20 +266611,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM042EDN30",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -266633,7 +266633,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -266683,20 +266683,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM007SLL09",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -266705,7 +266705,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -266755,20 +266755,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM003LIS02",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -266777,7 +266777,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -266827,20 +266827,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM041POL05",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -266849,7 +266849,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -266899,20 +266899,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM008SLL02",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -266921,7 +266921,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -266971,20 +266971,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM007SLL06",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -266993,7 +266993,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -267043,20 +267043,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM007POL01",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -267065,7 +267065,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -267115,20 +267115,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM008ECO01",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -267137,7 +267137,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -267187,20 +267187,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM008ASL02",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -267209,7 +267209,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -267259,20 +267259,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM007TDP02",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -267281,7 +267281,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -267331,20 +267331,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM008TDP11",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -267353,7 +267353,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -267403,20 +267403,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM047SLL14",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -267425,7 +267425,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -267475,20 +267475,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM008PHI01",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -267497,7 +267497,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -267547,20 +267547,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM007ELL10",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -267569,7 +267569,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -267619,20 +267619,20 @@
         {
           "url": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "label": "University of Cape Town — official master programme index",
-          "checkedAt": "2026-12-20",
+          "checkedAt": "2026-12-21",
           "kind": "institution",
           "sourceId": "world-cape-town-humanities-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-cape-town-humanities-masters",
         "sourceRecordId": "HM006ECO08",
         "kind": "institution",
         "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
         "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-        "checkedAt": "2026-12-20"
+        "checkedAt": "2026-12-21"
       },
       "imports": [
         {
@@ -267641,7 +267641,7 @@
           "kind": "institution",
           "recordUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
           "listingSourceUrl": "https://humanities.uct.ac.za/hum/postgraduate/studies/findprogramme",
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -295156,7 +295156,7 @@
       "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-hku-taught-masters",
-        "sourceRecordId": "10971c84-9dec-f111-84e9-002248ec39f7",
+        "sourceRecordId": "7fa3b630-06fd-f111-a2d0-70a8a501b6dc",
         "kind": "institution",
         "recordUrl": "https://portal.hku.hk/tpg-admissions/programme-listing",
         "listingSourceUrl": "https://portal.hku.hk/tpg-admissions/programme-listing",
@@ -295166,6 +295166,14 @@
         {
           "sourceId": "world-hku-taught-masters",
           "sourceRecordId": "10971c84-9dec-f111-84e9-002248ec39f7",
+          "kind": "institution",
+          "recordUrl": "https://portal.hku.hk/tpg-admissions/programme-listing",
+          "listingSourceUrl": "https://portal.hku.hk/tpg-admissions/programme-listing",
+          "checkedAt": "2026-12-21"
+        },
+        {
+          "sourceId": "world-hku-taught-masters",
+          "sourceRecordId": "7fa3b630-06fd-f111-a2d0-70a8a501b6dc",
           "kind": "institution",
           "recordUrl": "https://portal.hku.hk/tpg-admissions/programme-listing",
           "listingSourceUrl": "https://portal.hku.hk/tpg-admissions/programme-listing",
@@ -341194,13 +341202,21 @@
       "updatedAt": "2026-12-21",
       "provenance": {
         "sourceId": "world-hku-taught-masters",
-        "sourceRecordId": "84a64a5a-e0f8-f111-a2d0-002248ec39f7",
+        "sourceRecordId": "518a4484-00fd-f111-a2d0-6045bd56ead6",
         "kind": "institution",
         "recordUrl": "https://portal.hku.hk/tpg-admissions/programme-listing",
         "listingSourceUrl": "https://portal.hku.hk/tpg-admissions/programme-listing",
         "checkedAt": "2026-12-21"
       },
       "imports": [
+        {
+          "sourceId": "world-hku-taught-masters",
+          "sourceRecordId": "518a4484-00fd-f111-a2d0-6045bd56ead6",
+          "kind": "institution",
+          "recordUrl": "https://portal.hku.hk/tpg-admissions/programme-listing",
+          "listingSourceUrl": "https://portal.hku.hk/tpg-admissions/programme-listing",
+          "checkedAt": "2026-12-21"
+        },
         {
           "sourceId": "world-hku-taught-masters",
           "sourceRecordId": "84a64a5a-e0f8-f111-a2d0-002248ec39f7",
