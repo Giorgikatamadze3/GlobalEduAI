@@ -52,10 +52,10 @@
       "sourceId": "world-ubc-masters",
       "countryCode": "CA",
       "pages": 4,
-      "records": 220,
+      "records": 218,
       "accepted": 0,
-      "updated": 18,
-      "duplicates": 202
+      "updated": 15,
+      "duplicates": 203
     },
     {
       "sourceId": "world-edinburgh-masters",
@@ -153,8 +153,8 @@
       "pages": 1,
       "records": 156,
       "accepted": 0,
-      "updated": 1,
-      "duplicates": 155
+      "updated": 0,
+      "duplicates": 156
     },
     {
       "sourceId": "world-strasbourg-masters",

@@ -359,9 +359,9 @@
         ],
         "completeness": "partial"
       },
-      "institutionCount": 10280,
+      "institutionCount": 10281,
       "institutionsWithPrograms": 207,
-      "institutionsWithoutPrograms": 10073,
+      "institutionsWithoutPrograms": 10074,
       "programCount": 4408,
       "linkedProgramCount": 4408,
       "unmatchedProgramCount": 0,
@@ -2141,7 +2141,7 @@
         },
         {
           "countryCode": "US",
-          "institutionCount": 2353,
+          "institutionCount": 2354,
           "institutionsWithPrograms": 9,
           "programCount": 733
         },
@@ -2348,10 +2348,10 @@
           "sourceId": "world-ubc-masters",
           "countryCode": "CA",
           "pages": 4,
-          "records": 220,
+          "records": 218,
           "accepted": 0,
-          "updated": 18,
-          "duplicates": 202
+          "updated": 15,
+          "duplicates": 203
         },
         {
           "sourceId": "world-edinburgh-masters",
@@ -2449,8 +2449,8 @@
           "pages": 1,
           "records": 156,
           "accepted": 0,
-          "updated": 1,
-          "duplicates": 155
+          "updated": 0,
+          "duplicates": 156
         },
         {
           "sourceId": "world-strasbourg-masters",
@@ -218731,8 +218731,8 @@
         "sourceId": "world-ubc-masters",
         "sourceRecordId": "/prospective-students/graduate-degree-programs/master-of-public-health",
         "kind": "institution",
-        "recordUrl": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs?page=3",
-        "listingSourceUrl": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs?page=3",
+        "recordUrl": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs?page=2",
+        "listingSourceUrl": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs?page=2",
         "checkedAt": "2026-12-23"
       },
       "imports": [

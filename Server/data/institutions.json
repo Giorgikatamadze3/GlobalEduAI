@@ -6,15 +6,15 @@
     "license": "MIT",
     "licenseUrl": "https://raw.githubusercontent.com/Hipo/university-domains-list/master/LICENSE.txt",
     "retrievedAt": "2026-12-23",
-    "institutionCount": 10278,
+    "institutionCount": 10279,
     "countryCount": 200,
-    "upstreamRecordCount": 10278,
+    "upstreamRecordCount": 10279,
     "duplicateCount": 0,
     "rejectedCount": 0,
     "coverageNote": "Community-maintained institution directory, including universities, colleges and other listed higher-education providers. Not an exhaustive global register, accreditation confirmation, official admissions listing, or proof of active programs. Country count includes territories and the provider code XK. Unknown program facts must remain unknown.",
     "geographyNote": "Broad geographic grouping for browsing, not membership in the EU or eligibility for a scholarship. Transcontinental countries follow a consistent single-region mapping; geography does not determine admissions rights.",
-    "sourceSha256": "c55ba8934bda8205ea6ad34f60e6620e4968f1da5c20eebdba8561807c544ff8",
-    "sourceEtag": "W/\"2763cf1aa90d9de2ff9a0a214ed21d59886b82aac5b02f3379edea6da9be9874\""
+    "sourceSha256": "d374453d5ef487a1ab86e4533b6ef66ba14a658662fcc5fd41c5d6ea53d2431e",
+    "sourceEtag": "W/\"2e5ecd5d520ff536736788a7d9fe4fa2bd4658fa6494fccf8b12f8399803f09c\""
   },
   "institutions": [
     {
@@ -90120,6 +90120,26 @@
         "martincc.edu"
       ],
       "website": "http://www.martincc.edu/",
+      "source": {
+        "name": "Hipo University Domains and Names Data List",
+        "url": "https://raw.githubusercontent.com/Hipo/university-domains-list/master/world_universities_and_domains.json",
+        "retrievedAt": "2026-12-23"
+      },
+      "verificationStatus": "directory-listed"
+    },
+    {
+      "id": "inst_6a2d479e03028ee2ba995071",
+      "name": "Martin Luther College",
+      "countryCode": "US",
+      "country": "აშშ",
+      "countryEnglish": "United States",
+      "region": "north-america",
+      "city": null,
+      "stateProvince": "Minnesota",
+      "domains": [
+        "mlc-wels.edu"
+      ],
+      "website": "https://mlc-wels.edu/",
       "source": {
         "name": "Hipo University Domains and Names Data List",
         "url": "https://raw.githubusercontent.com/Hipo/university-domains-list/master/world_universities_and_domains.json",

@@ -377,9 +377,9 @@
       ],
       "completeness": "partial"
     },
-    "institutionCount": 10280,
+    "institutionCount": 10281,
     "institutionsWithPrograms": 207,
-    "institutionsWithoutPrograms": 10073,
+    "institutionsWithoutPrograms": 10074,
     "programCount": 4408,
     "linkedProgramCount": 4408,
     "unmatchedProgramCount": 0,
@@ -2159,7 +2159,7 @@
       },
       {
         "countryCode": "US",
-        "institutionCount": 2353,
+        "institutionCount": 2354,
         "institutionsWithPrograms": 9,
         "programCount": 733
       },
