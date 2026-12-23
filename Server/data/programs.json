@@ -2305,8 +2305,8 @@
           "pages": 1,
           "records": 115,
           "accepted": 0,
-          "updated": 115,
-          "duplicates": 0
+          "updated": 4,
+          "duplicates": 111
         },
         {
           "sourceId": "world-boston-masters",
@@ -2332,8 +2332,8 @@
           "pages": 1,
           "records": 143,
           "accepted": 0,
-          "updated": 143,
-          "duplicates": 0
+          "updated": 0,
+          "duplicates": 143
         },
         {
           "sourceId": "world-gwu-masters",
@@ -2348,10 +2348,10 @@
           "sourceId": "world-ubc-masters",
           "countryCode": "CA",
           "pages": 4,
-          "records": 219,
+          "records": 220,
           "accepted": 0,
-          "updated": 219,
-          "duplicates": 0
+          "updated": 18,
+          "duplicates": 202
         },
         {
           "sourceId": "world-edinburgh-masters",
@@ -2359,8 +2359,8 @@
           "pages": 1,
           "records": 220,
           "accepted": 0,
-          "updated": 220,
-          "duplicates": 0
+          "updated": 0,
+          "duplicates": 220
         },
         {
           "sourceId": "world-auckland-masters",
@@ -2368,8 +2368,8 @@
           "pages": 1,
           "records": 96,
           "accepted": 0,
-          "updated": 96,
-          "duplicates": 0
+          "updated": 0,
+          "duplicates": 96
         },
         {
           "sourceId": "world-chile-masters",
@@ -2386,8 +2386,8 @@
           "pages": 1,
           "records": 33,
           "accepted": 0,
-          "updated": 33,
-          "duplicates": 0
+          "updated": 0,
+          "duplicates": 33
         },
         {
           "sourceId": "world-cape-town-humanities-masters",
@@ -2395,8 +2395,8 @@
           "pages": 1,
           "records": 122,
           "accepted": 0,
-          "updated": 122,
-          "duplicates": 0
+          "updated": 0,
+          "duplicates": 122
         },
         {
           "sourceId": "world-trinity-dublin-masters",
@@ -2404,8 +2404,8 @@
           "pages": 1,
           "records": 137,
           "accepted": 0,
-          "updated": 137,
-          "duplicates": 0
+          "updated": 0,
+          "duplicates": 137
         },
         {
           "sourceId": "world-lund-masters-index",
@@ -2413,8 +2413,8 @@
           "pages": 1,
           "records": 19,
           "accepted": 0,
-          "updated": 19,
-          "duplicates": 0
+          "updated": 0,
+          "duplicates": 19
         },
         {
           "sourceId": "world-catholic-chile-masters",
@@ -2440,8 +2440,8 @@
           "pages": 1,
           "records": 143,
           "accepted": 0,
-          "updated": 143,
-          "duplicates": 0
+          "updated": 0,
+          "duplicates": 143
         },
         {
           "sourceId": "world-hku-taught-masters",
@@ -2449,8 +2449,8 @@
           "pages": 1,
           "records": 156,
           "accepted": 0,
-          "updated": 156,
-          "duplicates": 0
+          "updated": 1,
+          "duplicates": 155
         },
         {
           "sourceId": "world-strasbourg-masters",
@@ -2463,8 +2463,8 @@
           "pages": 1,
           "records": 18,
           "accepted": 0,
-          "updated": 18,
-          "duplicates": 0
+          "updated": 0,
+          "duplicates": 18
         },
         {
           "sourceId": "world-lyon1-masters",
@@ -2472,8 +2472,8 @@
           "pages": 1,
           "records": 54,
           "accepted": 0,
-          "updated": 54,
-          "duplicates": 0
+          "updated": 0,
+          "duplicates": 54
         }
       ],
       "completeness": "partial"
@@ -218720,7 +218720,7 @@
         {
           "url": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs?page=3",
           "label": "University of British Columbia — official master programme index",
-          "checkedAt": "2026-12-22",
+          "checkedAt": "2026-12-23",
           "kind": "institution",
           "sourceId": "world-ubc-masters"
         }
@@ -218731,8 +218731,8 @@
         "sourceId": "world-ubc-masters",
         "sourceRecordId": "/prospective-students/graduate-degree-programs/master-of-public-health",
         "kind": "institution",
-        "recordUrl": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs?page=2",
-        "listingSourceUrl": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs?page=2",
+        "recordUrl": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs?page=3",
+        "listingSourceUrl": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs?page=3",
         "checkedAt": "2026-12-23"
       },
       "imports": [
@@ -218750,7 +218750,7 @@
           "kind": "institution",
           "recordUrl": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs?page=3",
           "listingSourceUrl": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs?page=3",
-          "checkedAt": "2026-12-22"
+          "checkedAt": "2026-12-23"
         }
       ]
     },
@@ -296796,13 +296796,21 @@
       "updatedAt": "2026-12-23",
       "provenance": {
         "sourceId": "world-hku-taught-masters",
-        "sourceRecordId": "5ed48222-b7c2-f111-aaaf-6045bd56ec53",
+        "sourceRecordId": "4e51052c-8bfe-f111-a2d0-70a8a501b6dc",
         "kind": "institution",
         "recordUrl": "https://portal.hku.hk/tpg-admissions/programme-listing",
         "listingSourceUrl": "https://portal.hku.hk/tpg-admissions/programme-listing",
         "checkedAt": "2026-12-23"
       },
       "imports": [
+        {
+          "sourceId": "world-hku-taught-masters",
+          "sourceRecordId": "4e51052c-8bfe-f111-a2d0-70a8a501b6dc",
+          "kind": "institution",
+          "recordUrl": "https://portal.hku.hk/tpg-admissions/programme-listing",
+          "listingSourceUrl": "https://portal.hku.hk/tpg-admissions/programme-listing",
+          "checkedAt": "2026-12-23"
+        },
         {
           "sourceId": "world-hku-taught-masters",
           "sourceRecordId": "5ed48222-b7c2-f111-aaaf-6045bd56ec53",
