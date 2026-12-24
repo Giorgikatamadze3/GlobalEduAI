@@ -916,7 +916,7 @@
       {
         "id": "world-ubc-masters",
         "kind": "institution",
-        "checkedAt": "2026-12-23",
+        "checkedAt": "2026-12-24",
         "programCount": 215,
         "status": "partial",
         "complete": false
@@ -956,7 +956,7 @@
       {
         "id": "world-cape-town-humanities-masters",
         "kind": "institution",
-        "checkedAt": "2026-12-23",
+        "checkedAt": "2026-12-24",
         "programCount": 122,
         "status": "partial",
         "complete": false
