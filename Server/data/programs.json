@@ -2348,9 +2348,9 @@
           "sourceId": "world-ubc-masters",
           "countryCode": "CA",
           "pages": 4,
-          "records": 219,
+          "records": 220,
           "accepted": 0,
-          "updated": 16,
+          "updated": 17,
           "duplicates": 203
         },
         {
@@ -218720,7 +218720,7 @@
         {
           "url": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs?page=3",
           "label": "University of British Columbia — official master programme index",
-          "checkedAt": "2026-12-24",
+          "checkedAt": "2026-12-25",
           "kind": "institution",
           "sourceId": "world-ubc-masters"
         }
@@ -218731,8 +218731,8 @@
         "sourceId": "world-ubc-masters",
         "sourceRecordId": "/prospective-students/graduate-degree-programs/master-of-public-health",
         "kind": "institution",
-        "recordUrl": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs?page=2",
-        "listingSourceUrl": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs?page=2",
+        "recordUrl": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs?page=3",
+        "listingSourceUrl": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs?page=3",
         "checkedAt": "2026-12-25"
       },
       "imports": [
@@ -218750,7 +218750,7 @@
           "kind": "institution",
           "recordUrl": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs?page=3",
           "listingSourceUrl": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs?page=3",
-          "checkedAt": "2026-12-24"
+          "checkedAt": "2026-12-25"
         }
       ]
     },
