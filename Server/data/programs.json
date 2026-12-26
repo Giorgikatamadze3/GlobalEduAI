@@ -2350,8 +2350,8 @@
           "pages": 4,
           "records": 219,
           "accepted": 0,
-          "updated": 16,
-          "duplicates": 203
+          "updated": 17,
+          "duplicates": 202
         },
         {
           "sourceId": "world-edinburgh-masters",
@@ -218731,8 +218731,8 @@
         "sourceId": "world-ubc-masters",
         "sourceRecordId": "/prospective-students/graduate-degree-programs/master-of-public-health",
         "kind": "institution",
-        "recordUrl": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs?page=3",
-        "listingSourceUrl": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs?page=3",
+        "recordUrl": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs?page=2",
+        "listingSourceUrl": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs?page=2",
         "checkedAt": "2026-12-26"
       },
       "imports": [
