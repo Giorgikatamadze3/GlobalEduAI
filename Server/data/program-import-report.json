@@ -166,7 +166,7 @@
         },
         {
           "countryCode": "FI",
-          "institutionCount": 35,
+          "institutionCount": 36,
           "institutionsWithPrograms": 2,
           "programCount": 6
         },
@@ -377,9 +377,9 @@
       ],
       "completeness": "partial"
     },
-    "institutionCount": 10281,
+    "institutionCount": 10283,
     "institutionsWithPrograms": 207,
-    "institutionsWithoutPrograms": 10074,
+    "institutionsWithoutPrograms": 10076,
     "programCount": 4408,
     "linkedProgramCount": 4408,
     "unmatchedProgramCount": 0,
@@ -1373,7 +1373,7 @@
       },
       {
         "countryCode": "FI",
-        "institutionCount": 35,
+        "institutionCount": 36,
         "institutionsWithPrograms": 2,
         "programCount": 6
       },
@@ -1907,7 +1907,7 @@
       },
       {
         "countryCode": "PH",
-        "institutionCount": 119,
+        "institutionCount": 117,
         "institutionsWithPrograms": 0,
         "programCount": 0
       },
@@ -2201,7 +2201,7 @@
       },
       {
         "countryCode": "VN",
-        "institutionCount": 60,
+        "institutionCount": 63,
         "institutionsWithPrograms": 0,
         "programCount": 0
       },

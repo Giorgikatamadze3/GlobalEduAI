@@ -148,7 +148,7 @@
           },
           {
             "countryCode": "FI",
-            "institutionCount": 35,
+            "institutionCount": 36,
             "institutionsWithPrograms": 2,
             "programCount": 6
           },
@@ -359,9 +359,9 @@
         ],
         "completeness": "partial"
       },
-      "institutionCount": 10281,
+      "institutionCount": 10283,
       "institutionsWithPrograms": 207,
-      "institutionsWithoutPrograms": 10074,
+      "institutionsWithoutPrograms": 10076,
       "programCount": 4408,
       "linkedProgramCount": 4408,
       "unmatchedProgramCount": 0,
@@ -1355,7 +1355,7 @@
         },
         {
           "countryCode": "FI",
-          "institutionCount": 35,
+          "institutionCount": 36,
           "institutionsWithPrograms": 2,
           "programCount": 6
         },
@@ -1889,7 +1889,7 @@
         },
         {
           "countryCode": "PH",
-          "institutionCount": 119,
+          "institutionCount": 117,
           "institutionsWithPrograms": 0,
           "programCount": 0
         },
@@ -2183,7 +2183,7 @@
         },
         {
           "countryCode": "VN",
-          "institutionCount": 60,
+          "institutionCount": 63,
           "institutionsWithPrograms": 0,
           "programCount": 0
         },
@@ -2348,10 +2348,10 @@
           "sourceId": "world-ubc-masters",
           "countryCode": "CA",
           "pages": 4,
-          "records": 220,
+          "records": 219,
           "accepted": 0,
           "updated": 17,
-          "duplicates": 203
+          "duplicates": 202
         },
         {
           "sourceId": "world-edinburgh-masters",
@@ -218667,7 +218667,7 @@
       "institutionName": "University of British Columbia",
       "institutionWebsite": "https://ubc.ca/",
       "countryCode": "CA",
-      "title": "Master of Public Health (MPH)",
+      "title": "Population and Public Health Master of Public Health Faculty of Medicine",
       "field": null,
       "category": null,
       "degree": "master",
@@ -218731,8 +218731,8 @@
         "sourceId": "world-ubc-masters",
         "sourceRecordId": "/prospective-students/graduate-degree-programs/master-of-public-health",
         "kind": "institution",
-        "recordUrl": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs?page=3",
-        "listingSourceUrl": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs?page=3",
+        "recordUrl": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs?page=2",
+        "listingSourceUrl": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs?page=2",
         "checkedAt": "2026-12-27"
       },
       "imports": [

@@ -6,15 +6,15 @@
     "license": "MIT",
     "licenseUrl": "https://raw.githubusercontent.com/Hipo/university-domains-list/master/LICENSE.txt",
     "retrievedAt": "2026-12-27",
-    "institutionCount": 10279,
+    "institutionCount": 10281,
     "countryCount": 200,
-    "upstreamRecordCount": 10279,
+    "upstreamRecordCount": 10281,
     "duplicateCount": 0,
     "rejectedCount": 0,
     "coverageNote": "Community-maintained institution directory, including universities, colleges and other listed higher-education providers. Not an exhaustive global register, accreditation confirmation, official admissions listing, or proof of active programs. Country count includes territories and the provider code XK. Unknown program facts must remain unknown.",
     "geographyNote": "Broad geographic grouping for browsing, not membership in the EU or eligibility for a scholarship. Transcontinental countries follow a consistent single-region mapping; geography does not determine admissions rights.",
-    "sourceSha256": "d374453d5ef487a1ab86e4533b6ef66ba14a658662fcc5fd41c5d6ea53d2431e",
-    "sourceEtag": "W/\"2e5ecd5d520ff536736788a7d9fe4fa2bd4658fa6494fccf8b12f8399803f09c\""
+    "sourceSha256": "23f8b3a2763d2108628c83c60bf22fbf6fd35bb4f9f6c88558709fbba425b526",
+    "sourceEtag": "W/\"bbab473444e929b521cc10884576f261ed5b1228f6d9a6235f7eaeaf5bb13883\""
   },
   "institutions": [
     {
@@ -9694,28 +9694,9 @@
       "countryEnglish": "Philippines",
       "region": "asia",
       "city": null,
-      "stateProvince": null,
+      "stateProvince": "National Capital Region",
       "domains": [
-        "admu.edu.ph"
-      ],
-      "website": "http://www.admu.edu.ph/",
-      "source": {
-        "name": "Hipo University Domains and Names Data List",
-        "url": "https://raw.githubusercontent.com/Hipo/university-domains-list/master/world_universities_and_domains.json",
-        "retrievedAt": "2026-12-27"
-      },
-      "verificationStatus": "directory-listed"
-    },
-    {
-      "id": "inst_5407a39a24dbf8f5188a6c8c",
-      "name": "Ateneo de Manila University",
-      "countryCode": "PH",
-      "country": "ფილიპინები",
-      "countryEnglish": "Philippines",
-      "region": "asia",
-      "city": null,
-      "stateProvince": null,
-      "domains": [
+        "admu.edu.ph",
         "ateneo.edu"
       ],
       "website": "https://ateneo.edu/",
@@ -54392,6 +54373,26 @@
       "verificationStatus": "directory-listed"
     },
     {
+      "id": "inst_9f0ca2f0e002a88150cb9f57",
+      "name": "Hanoi Law University",
+      "countryCode": "VN",
+      "country": "ვიეტნამი",
+      "countryEnglish": "Viet Nam",
+      "region": "asia",
+      "city": null,
+      "stateProvince": null,
+      "domains": [
+        "hlu.edu.vn"
+      ],
+      "website": "https://en.hlu.edu.vn/",
+      "source": {
+        "name": "Hipo University Domains and Names Data List",
+        "url": "https://raw.githubusercontent.com/Hipo/university-domains-list/master/world_universities_and_domains.json",
+        "retrievedAt": "2026-12-27"
+      },
+      "verificationStatus": "directory-listed"
+    },
+    {
       "id": "inst_0ee8e3b09170cad5419d034c",
       "name": "Hanoi Medical University",
       "countryCode": "VN",
@@ -54573,6 +54574,26 @@
       "verificationStatus": "directory-listed"
     },
     {
+      "id": "inst_c0d4674218f06ee1291fcdfe",
+      "name": "Hanoi University of Culture",
+      "countryCode": "VN",
+      "country": "ვიეტნამი",
+      "countryEnglish": "Viet Nam",
+      "region": "asia",
+      "city": null,
+      "stateProvince": "Hanoi",
+      "domains": [
+        "huc.edu.vn"
+      ],
+      "website": "https://huc.edu.vn/",
+      "source": {
+        "name": "Hipo University Domains and Names Data List",
+        "url": "https://raw.githubusercontent.com/Hipo/university-domains-list/master/world_universities_and_domains.json",
+        "retrievedAt": "2026-12-27"
+      },
+      "verificationStatus": "directory-listed"
+    },
+    {
       "id": "inst_dc3cc69f32162faafa979428",
       "name": "Hanoi University of Mining and Geology",
       "countryCode": "VN",
@@ -54585,6 +54606,26 @@
         "humg.edu.vn"
       ],
       "website": "http://www.humg.edu.vn/",
+      "source": {
+        "name": "Hipo University Domains and Names Data List",
+        "url": "https://raw.githubusercontent.com/Hipo/university-domains-list/master/world_universities_and_domains.json",
+        "retrievedAt": "2026-12-27"
+      },
+      "verificationStatus": "directory-listed"
+    },
+    {
+      "id": "inst_97795a7e411299b0650ecff8",
+      "name": "Hanoi University of Public Health",
+      "countryCode": "VN",
+      "country": "ვიეტნამი",
+      "countryEnglish": "Viet Nam",
+      "region": "asia",
+      "city": null,
+      "stateProvince": "Hanoi",
+      "domains": [
+        "huph.edu.vn"
+      ],
+      "website": "https://huph.edu.vn/",
       "source": {
         "name": "Hipo University Domains and Names Data List",
         "url": "https://raw.githubusercontent.com/Hipo/university-domains-list/master/world_universities_and_domains.json",
@@ -182186,6 +182227,26 @@
       "verificationStatus": "directory-listed"
     },
     {
+      "id": "inst_342c8466a7009c94502fcd13",
+      "name": "University of Eastern Finland",
+      "countryCode": "FI",
+      "country": "ფინეთი",
+      "countryEnglish": "Finland",
+      "region": "europe",
+      "city": null,
+      "stateProvince": null,
+      "domains": [
+        "uef.fi"
+      ],
+      "website": "https://www.uef.fi/",
+      "source": {
+        "name": "Hipo University Domains and Names Data List",
+        "url": "https://raw.githubusercontent.com/Hipo/university-domains-list/master/world_universities_and_domains.json",
+        "retrievedAt": "2026-12-27"
+      },
+      "verificationStatus": "directory-listed"
+    },
+    {
       "id": "inst_53da27653a30e6a19f80fde4",
       "name": "University of Eastern Philippines",
       "countryCode": "PH",
@@ -193048,26 +193109,6 @@
         "upv.edu.ph"
       ],
       "website": "http://www.upv.edu.ph/",
-      "source": {
-        "name": "Hipo University Domains and Names Data List",
-        "url": "https://raw.githubusercontent.com/Hipo/university-domains-list/master/world_universities_and_domains.json",
-        "retrievedAt": "2026-12-27"
-      },
-      "verificationStatus": "directory-listed"
-    },
-    {
-      "id": "inst_c8e05861b63569dc21f84253",
-      "name": "University of the Philippines Visayas - Cebu High School",
-      "countryCode": "PH",
-      "country": "ფილიპინები",
-      "countryEnglish": "Philippines",
-      "region": "asia",
-      "city": null,
-      "stateProvince": "Central Visayas",
-      "domains": [
-        "uphighschoolcebu.edu.ph"
-      ],
-      "website": "http://www.uphighschoolcebu.edu.ph/",
       "source": {
         "name": "Hipo University Domains and Names Data List",
         "url": "https://raw.githubusercontent.com/Hipo/university-domains-list/master/world_universities_and_domains.json",
