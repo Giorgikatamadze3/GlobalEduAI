@@ -2271,7 +2271,7 @@
       },
       "university-uppsala-it-masters": {
         "sourceId": "university-uppsala-it-masters",
-        "asOf": "2026-12-28",
+        "asOf": "2026-12-29",
         "listingComplete": true,
         "complete": false,
         "recordsFetched": 8,
@@ -2305,8 +2305,8 @@
           "pages": 1,
           "records": 115,
           "accepted": 0,
-          "updated": 115,
-          "duplicates": 0
+          "updated": 4,
+          "duplicates": 111
         },
         {
           "sourceId": "world-boston-masters",
@@ -2332,8 +2332,8 @@
           "pages": 1,
           "records": 143,
           "accepted": 0,
-          "updated": 143,
-          "duplicates": 0
+          "updated": 0,
+          "duplicates": 143
         },
         {
           "sourceId": "world-gwu-masters",
@@ -2348,10 +2348,10 @@
           "sourceId": "world-ubc-masters",
           "countryCode": "CA",
           "pages": 4,
-          "records": 220,
+          "records": 219,
           "accepted": 0,
-          "updated": 220,
-          "duplicates": 0
+          "updated": 17,
+          "duplicates": 202
         },
         {
           "sourceId": "world-edinburgh-masters",
@@ -2359,8 +2359,8 @@
           "pages": 1,
           "records": 220,
           "accepted": 0,
-          "updated": 220,
-          "duplicates": 0
+          "updated": 0,
+          "duplicates": 220
         },
         {
           "sourceId": "world-auckland-masters",
@@ -2368,8 +2368,8 @@
           "pages": 1,
           "records": 96,
           "accepted": 0,
-          "updated": 96,
-          "duplicates": 0
+          "updated": 0,
+          "duplicates": 96
         },
         {
           "sourceId": "world-chile-masters",
@@ -2386,8 +2386,8 @@
           "pages": 1,
           "records": 33,
           "accepted": 0,
-          "updated": 33,
-          "duplicates": 0
+          "updated": 0,
+          "duplicates": 33
         },
         {
           "sourceId": "world-cape-town-humanities-masters",
@@ -2404,8 +2404,8 @@
           "pages": 1,
           "records": 137,
           "accepted": 0,
-          "updated": 137,
-          "duplicates": 0
+          "updated": 0,
+          "duplicates": 137
         },
         {
           "sourceId": "world-lund-masters-index",
@@ -2413,8 +2413,8 @@
           "pages": 1,
           "records": 19,
           "accepted": 0,
-          "updated": 19,
-          "duplicates": 0
+          "updated": 0,
+          "duplicates": 19
         },
         {
           "sourceId": "world-catholic-chile-masters",
@@ -2440,8 +2440,8 @@
           "pages": 1,
           "records": 143,
           "accepted": 0,
-          "updated": 143,
-          "duplicates": 0
+          "updated": 0,
+          "duplicates": 143
         },
         {
           "sourceId": "world-hku-taught-masters",
@@ -2449,8 +2449,8 @@
           "pages": 1,
           "records": 156,
           "accepted": 0,
-          "updated": 156,
-          "duplicates": 0
+          "updated": 0,
+          "duplicates": 156
         },
         {
           "sourceId": "world-strasbourg-masters",
@@ -2463,8 +2463,8 @@
           "pages": 1,
           "records": 18,
           "accepted": 0,
-          "updated": 18,
-          "duplicates": 0
+          "updated": 0,
+          "duplicates": 18
         },
         {
           "sourceId": "world-lyon1-masters",
@@ -2472,8 +2472,8 @@
           "pages": 1,
           "records": 54,
           "accepted": 0,
-          "updated": 54,
-          "duplicates": 0
+          "updated": 0,
+          "duplicates": 54
         }
       ],
       "completeness": "partial"
@@ -142265,27 +142265,27 @@
         {
           "url": "https://www.uu.se/en/study/masters-studies/masters-programmes/subjects/information-technology-and-data-science.html",
           "label": "Uppsala University — official master programme listings",
-          "checkedAt": "2026-12-28",
+          "checkedAt": "2026-12-29",
           "kind": "institution",
           "sourceId": "university-uppsala-it-masters"
         },
         {
           "url": "https://www.uu.se/en/study/programme/masters-programme-data-science-machine-learning-and-statistics",
           "label": "Data Science - Machine Learning and Statistics",
-          "checkedAt": "2026-12-28",
+          "checkedAt": "2026-12-29",
           "kind": "institution",
           "sourceId": "university-uppsala-it-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-28",
+      "updatedAt": "2026-12-29",
       "provenance": {
         "sourceId": "university-uppsala-it-masters",
         "sourceRecordId": "/en/study/programme/masters-programme-data-science-machine-learning-and-statistics",
         "kind": "institution",
         "recordUrl": "https://www.uu.se/en/study/masters-studies/masters-programmes/subjects/information-technology-and-data-science.html",
         "listingSourceUrl": "https://www.uu.se/en/study/masters-studies/masters-programmes/subjects/information-technology-and-data-science.html",
-        "checkedAt": "2026-12-28"
+        "checkedAt": "2026-12-29"
       },
       "imports": [
         {
@@ -142294,7 +142294,7 @@
           "kind": "institution",
           "recordUrl": "https://www.uu.se/en/study/masters-studies/masters-programmes/subjects/information-technology-and-data-science.html",
           "listingSourceUrl": "https://www.uu.se/en/study/masters-studies/masters-programmes/subjects/information-technology-and-data-science.html",
-          "checkedAt": "2026-12-28"
+          "checkedAt": "2026-12-29"
         }
       ]
     },
@@ -142343,27 +142343,27 @@
         {
           "url": "https://www.uu.se/en/study/masters-studies/masters-programmes/subjects/information-technology-and-data-science.html",
           "label": "Uppsala University — official master programme listings",
-          "checkedAt": "2026-12-28",
+          "checkedAt": "2026-12-29",
           "kind": "institution",
           "sourceId": "university-uppsala-it-masters"
         },
         {
           "url": "https://www.uu.se/en/study/programme/masters-programme-computer-science",
           "label": "Computer Science",
-          "checkedAt": "2026-12-28",
+          "checkedAt": "2026-12-29",
           "kind": "institution",
           "sourceId": "university-uppsala-it-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-28",
+      "updatedAt": "2026-12-29",
       "provenance": {
         "sourceId": "university-uppsala-it-masters",
         "sourceRecordId": "/en/study/programme/masters-programme-computer-science",
         "kind": "institution",
         "recordUrl": "https://www.uu.se/en/study/masters-studies/masters-programmes/subjects/information-technology-and-data-science.html",
         "listingSourceUrl": "https://www.uu.se/en/study/masters-studies/masters-programmes/subjects/information-technology-and-data-science.html",
-        "checkedAt": "2026-12-28"
+        "checkedAt": "2026-12-29"
       },
       "imports": [
         {
@@ -142372,7 +142372,7 @@
           "kind": "institution",
           "recordUrl": "https://www.uu.se/en/study/masters-studies/masters-programmes/subjects/information-technology-and-data-science.html",
           "listingSourceUrl": "https://www.uu.se/en/study/masters-studies/masters-programmes/subjects/information-technology-and-data-science.html",
-          "checkedAt": "2026-12-28"
+          "checkedAt": "2026-12-29"
         }
       ]
     },
@@ -142421,27 +142421,27 @@
         {
           "url": "https://www.uu.se/en/study/masters-studies/masters-programmes/subjects/information-technology-and-data-science.html",
           "label": "Uppsala University — official master programme listings",
-          "checkedAt": "2026-12-28",
+          "checkedAt": "2026-12-29",
           "kind": "institution",
           "sourceId": "university-uppsala-it-masters"
         },
         {
           "url": "https://www.uu.se/en/study/programme/masters-programme-data-science-data-engineering",
           "label": "Data Science - Data Engineering",
-          "checkedAt": "2026-12-28",
+          "checkedAt": "2026-12-29",
           "kind": "institution",
           "sourceId": "university-uppsala-it-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-28",
+      "updatedAt": "2026-12-29",
       "provenance": {
         "sourceId": "university-uppsala-it-masters",
         "sourceRecordId": "/en/study/programme/masters-programme-data-science-data-engineering",
         "kind": "institution",
         "recordUrl": "https://www.uu.se/en/study/masters-studies/masters-programmes/subjects/information-technology-and-data-science.html",
         "listingSourceUrl": "https://www.uu.se/en/study/masters-studies/masters-programmes/subjects/information-technology-and-data-science.html",
-        "checkedAt": "2026-12-28"
+        "checkedAt": "2026-12-29"
       },
       "imports": [
         {
@@ -142450,7 +142450,7 @@
           "kind": "institution",
           "recordUrl": "https://www.uu.se/en/study/masters-studies/masters-programmes/subjects/information-technology-and-data-science.html",
           "listingSourceUrl": "https://www.uu.se/en/study/masters-studies/masters-programmes/subjects/information-technology-and-data-science.html",
-          "checkedAt": "2026-12-28"
+          "checkedAt": "2026-12-29"
         }
       ]
     },
@@ -142499,27 +142499,27 @@
         {
           "url": "https://www.uu.se/en/study/masters-studies/masters-programmes/subjects/information-technology-and-data-science.html",
           "label": "Uppsala University — official master programme listings",
-          "checkedAt": "2026-12-28",
+          "checkedAt": "2026-12-29",
           "kind": "institution",
           "sourceId": "university-uppsala-it-masters"
         },
         {
           "url": "https://www.uu.se/en/study/programme/masters-programme-bioinformatics-computer-science-background",
           "label": "Bioinformatics - Computer Science Background",
-          "checkedAt": "2026-12-28",
+          "checkedAt": "2026-12-29",
           "kind": "institution",
           "sourceId": "university-uppsala-it-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-28",
+      "updatedAt": "2026-12-29",
       "provenance": {
         "sourceId": "university-uppsala-it-masters",
         "sourceRecordId": "/en/study/programme/masters-programme-bioinformatics-computer-science-background",
         "kind": "institution",
         "recordUrl": "https://www.uu.se/en/study/masters-studies/masters-programmes/subjects/information-technology-and-data-science.html",
         "listingSourceUrl": "https://www.uu.se/en/study/masters-studies/masters-programmes/subjects/information-technology-and-data-science.html",
-        "checkedAt": "2026-12-28"
+        "checkedAt": "2026-12-29"
       },
       "imports": [
         {
@@ -142528,7 +142528,7 @@
           "kind": "institution",
           "recordUrl": "https://www.uu.se/en/study/masters-studies/masters-programmes/subjects/information-technology-and-data-science.html",
           "listingSourceUrl": "https://www.uu.se/en/study/masters-studies/masters-programmes/subjects/information-technology-and-data-science.html",
-          "checkedAt": "2026-12-28"
+          "checkedAt": "2026-12-29"
         }
       ]
     },
@@ -142577,27 +142577,27 @@
         {
           "url": "https://www.uu.se/en/study/masters-studies/masters-programmes/subjects/information-technology-and-data-science.html",
           "label": "Uppsala University — official master programme listings",
-          "checkedAt": "2026-12-28",
+          "checkedAt": "2026-12-29",
           "kind": "institution",
           "sourceId": "university-uppsala-it-masters"
         },
         {
           "url": "https://www.uu.se/en/study/programme/masters-programme-data-science-image-analysis-and-machine-learning",
           "label": "Data Science – Image Analysis and Machine Learning",
-          "checkedAt": "2026-12-28",
+          "checkedAt": "2026-12-29",
           "kind": "institution",
           "sourceId": "university-uppsala-it-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-28",
+      "updatedAt": "2026-12-29",
       "provenance": {
         "sourceId": "university-uppsala-it-masters",
         "sourceRecordId": "/en/study/programme/masters-programme-data-science-image-analysis-and-machine-learning",
         "kind": "institution",
         "recordUrl": "https://www.uu.se/en/study/masters-studies/masters-programmes/subjects/information-technology-and-data-science.html",
         "listingSourceUrl": "https://www.uu.se/en/study/masters-studies/masters-programmes/subjects/information-technology-and-data-science.html",
-        "checkedAt": "2026-12-28"
+        "checkedAt": "2026-12-29"
       },
       "imports": [
         {
@@ -142606,7 +142606,7 @@
           "kind": "institution",
           "recordUrl": "https://www.uu.se/en/study/masters-studies/masters-programmes/subjects/information-technology-and-data-science.html",
           "listingSourceUrl": "https://www.uu.se/en/study/masters-studies/masters-programmes/subjects/information-technology-and-data-science.html",
-          "checkedAt": "2026-12-28"
+          "checkedAt": "2026-12-29"
         }
       ]
     },
@@ -142655,27 +142655,27 @@
         {
           "url": "https://www.uu.se/en/study/masters-studies/masters-programmes/subjects/information-technology-and-data-science.html",
           "label": "Uppsala University — official master programme listings",
-          "checkedAt": "2026-12-28",
+          "checkedAt": "2026-12-29",
           "kind": "institution",
           "sourceId": "university-uppsala-it-masters"
         },
         {
           "url": "https://www.uu.se/en/study/programme/masters-programme-human-computer-interaction",
           "label": "Human-Computer Interaction",
-          "checkedAt": "2026-12-28",
+          "checkedAt": "2026-12-29",
           "kind": "institution",
           "sourceId": "university-uppsala-it-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-28",
+      "updatedAt": "2026-12-29",
       "provenance": {
         "sourceId": "university-uppsala-it-masters",
         "sourceRecordId": "/en/study/programme/masters-programme-human-computer-interaction",
         "kind": "institution",
         "recordUrl": "https://www.uu.se/en/study/masters-studies/masters-programmes/subjects/information-technology-and-data-science.html",
         "listingSourceUrl": "https://www.uu.se/en/study/masters-studies/masters-programmes/subjects/information-technology-and-data-science.html",
-        "checkedAt": "2026-12-28"
+        "checkedAt": "2026-12-29"
       },
       "imports": [
         {
@@ -142684,7 +142684,7 @@
           "kind": "institution",
           "recordUrl": "https://www.uu.se/en/study/masters-studies/masters-programmes/subjects/information-technology-and-data-science.html",
           "listingSourceUrl": "https://www.uu.se/en/study/masters-studies/masters-programmes/subjects/information-technology-and-data-science.html",
-          "checkedAt": "2026-12-28"
+          "checkedAt": "2026-12-29"
         }
       ]
     },
@@ -142733,27 +142733,27 @@
         {
           "url": "https://www.uu.se/en/study/masters-studies/masters-programmes/subjects/information-technology-and-data-science.html",
           "label": "Uppsala University — official master programme listings",
-          "checkedAt": "2026-12-28",
+          "checkedAt": "2026-12-29",
           "kind": "institution",
           "sourceId": "university-uppsala-it-masters"
         },
         {
           "url": "https://www.uu.se/en/study/programme/masters-programme-embedded-systems",
           "label": "Embedded Systems",
-          "checkedAt": "2026-12-28",
+          "checkedAt": "2026-12-29",
           "kind": "institution",
           "sourceId": "university-uppsala-it-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-28",
+      "updatedAt": "2026-12-29",
       "provenance": {
         "sourceId": "university-uppsala-it-masters",
         "sourceRecordId": "/en/study/programme/masters-programme-embedded-systems",
         "kind": "institution",
         "recordUrl": "https://www.uu.se/en/study/masters-studies/masters-programmes/subjects/information-technology-and-data-science.html",
         "listingSourceUrl": "https://www.uu.se/en/study/masters-studies/masters-programmes/subjects/information-technology-and-data-science.html",
-        "checkedAt": "2026-12-28"
+        "checkedAt": "2026-12-29"
       },
       "imports": [
         {
@@ -142762,7 +142762,7 @@
           "kind": "institution",
           "recordUrl": "https://www.uu.se/en/study/masters-studies/masters-programmes/subjects/information-technology-and-data-science.html",
           "listingSourceUrl": "https://www.uu.se/en/study/masters-studies/masters-programmes/subjects/information-technology-and-data-science.html",
-          "checkedAt": "2026-12-28"
+          "checkedAt": "2026-12-29"
         }
       ]
     },
@@ -142811,27 +142811,27 @@
         {
           "url": "https://www.uu.se/en/study/masters-studies/masters-programmes/subjects/information-technology-and-data-science.html",
           "label": "Uppsala University — official master programme listings",
-          "checkedAt": "2026-12-28",
+          "checkedAt": "2026-12-29",
           "kind": "institution",
           "sourceId": "university-uppsala-it-masters"
         },
         {
           "url": "https://www.uu.se/en/study/programme/masters-programme-information-systems",
           "label": "Information Systems",
-          "checkedAt": "2026-12-28",
+          "checkedAt": "2026-12-29",
           "kind": "institution",
           "sourceId": "university-uppsala-it-masters"
         }
       ],
       "verificationStatus": "official-source",
-      "updatedAt": "2026-12-28",
+      "updatedAt": "2026-12-29",
       "provenance": {
         "sourceId": "university-uppsala-it-masters",
         "sourceRecordId": "/en/study/programme/masters-programme-information-systems",
         "kind": "institution",
         "recordUrl": "https://www.uu.se/en/study/masters-studies/masters-programmes/subjects/information-technology-and-data-science.html",
         "listingSourceUrl": "https://www.uu.se/en/study/masters-studies/masters-programmes/subjects/information-technology-and-data-science.html",
-        "checkedAt": "2026-12-28"
+        "checkedAt": "2026-12-29"
       },
       "imports": [
         {
@@ -142840,7 +142840,7 @@
           "kind": "institution",
           "recordUrl": "https://www.uu.se/en/study/masters-studies/masters-programmes/subjects/information-technology-and-data-science.html",
           "listingSourceUrl": "https://www.uu.se/en/study/masters-studies/masters-programmes/subjects/information-technology-and-data-science.html",
-          "checkedAt": "2026-12-28"
+          "checkedAt": "2026-12-29"
         }
       ]
     },
@@ -218731,8 +218731,8 @@
         "sourceId": "world-ubc-masters",
         "sourceRecordId": "/prospective-students/graduate-degree-programs/master-of-public-health",
         "kind": "institution",
-        "recordUrl": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs?page=3",
-        "listingSourceUrl": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs?page=3",
+        "recordUrl": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs?page=2",
+        "listingSourceUrl": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs?page=2",
         "checkedAt": "2026-12-29"
       },
       "imports": [
