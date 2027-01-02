@@ -1,39 +1,39 @@
 {
-  "attemptedAt": "2027-01-01T19:49:15.227Z",
+  "attemptedAt": "2027-01-02T06:05:02.732Z",
   "intervalHours": 6,
   "status": "partial",
-  "lastSuccessfulAt": "2027-01-01T19:50:48.168Z",
+  "lastSuccessfulAt": "2027-01-02T06:06:11.319Z",
   "sources": [
     {
       "id": "hipo-universities",
       "status": "checked",
-      "checkedAt": "2027-01-01T19:49:16.034Z"
+      "checkedAt": "2027-01-02T06:05:03.228Z"
     },
     {
       "id": "daad-international-programmes",
       "status": "failed",
       "previousSnapshotPreserved": true,
-      "reason": "Robots policy unavailable: HTTP 403"
+      "reason": "Robots policy redirected off origin."
     },
     {
       "id": "university-oslo-masters",
       "status": "checked",
-      "checkedAt": "2027-01-01T19:49:21.240Z"
+      "checkedAt": "2027-01-02T06:05:08.439Z"
     },
     {
       "id": "university-vienna-masters",
       "status": "checked",
-      "checkedAt": "2027-01-01T19:49:25.996Z"
+      "checkedAt": "2027-01-02T06:05:11.939Z"
     },
     {
       "id": "university-uppsala-it-masters",
       "status": "checked",
-      "checkedAt": "2027-01-01T19:49:31.043Z"
+      "checkedAt": "2027-01-02T06:05:16.008Z"
     },
     {
       "id": "university-copenhagen-masters",
       "status": "checked",
-      "checkedAt": "2027-01-01T19:49:35.145Z"
+      "checkedAt": "2027-01-02T06:05:19.275Z"
     },
     {
       "id": "world-boston-masters",
@@ -50,7 +50,7 @@
     {
       "id": "world-wisconsin-masters",
       "status": "checked",
-      "checkedAt": "2027-01-01T19:49:41.025Z"
+      "checkedAt": "2027-01-02T06:05:23.411Z"
     },
     {
       "id": "world-gwu-masters",
@@ -61,17 +61,17 @@
     {
       "id": "world-ubc-masters",
       "status": "checked",
-      "checkedAt": "2027-01-01T19:49:46.241Z"
+      "checkedAt": "2027-01-02T06:05:28.109Z"
     },
     {
       "id": "world-edinburgh-masters",
       "status": "checked",
-      "checkedAt": "2027-01-01T19:49:49.223Z"
+      "checkedAt": "2027-01-02T06:05:30.330Z"
     },
     {
       "id": "world-auckland-masters",
       "status": "checked",
-      "checkedAt": "2027-01-01T19:49:52.718Z"
+      "checkedAt": "2027-01-02T06:05:34.509Z"
     },
     {
       "id": "world-chile-masters",
@@ -82,22 +82,22 @@
     {
       "id": "world-twente-masters",
       "status": "checked",
-      "checkedAt": "2027-01-01T19:49:57.224Z"
+      "checkedAt": "2027-01-02T06:05:38.062Z"
     },
     {
       "id": "world-cape-town-humanities-masters",
       "status": "checked",
-      "checkedAt": "2027-01-01T19:50:08.995Z"
+      "checkedAt": "2027-01-02T06:05:40.825Z"
     },
     {
       "id": "world-trinity-dublin-masters",
       "status": "checked",
-      "checkedAt": "2027-01-01T19:50:14.399Z"
+      "checkedAt": "2027-01-02T06:05:44.018Z"
     },
     {
       "id": "world-lund-masters-index",
       "status": "checked",
-      "checkedAt": "2027-01-01T19:50:17.589Z"
+      "checkedAt": "2027-01-02T06:05:46.372Z"
     },
     {
       "id": "world-catholic-chile-masters",
@@ -114,30 +114,30 @@
     {
       "id": "world-bologna-masters",
       "status": "checked",
-      "checkedAt": "2027-01-01T19:50:30.071Z"
+      "checkedAt": "2027-01-02T06:05:54.926Z"
     },
     {
       "id": "world-hku-taught-masters",
       "status": "checked",
-      "checkedAt": "2027-01-01T19:50:35.964Z"
+      "checkedAt": "2027-01-02T06:06:00.862Z"
     },
     {
       "id": "world-valencia-masters",
       "status": "checked",
-      "checkedAt": "2027-01-01T19:50:40.233Z"
+      "checkedAt": "2027-01-02T06:06:04.992Z"
     },
     {
       "id": "world-sorbonne-science-masters",
       "status": "checked",
-      "checkedAt": "2027-01-01T19:50:43.390Z"
+      "checkedAt": "2027-01-02T06:06:07.133Z"
     },
     {
       "id": "world-lyon1-masters",
       "status": "checked",
-      "checkedAt": "2027-01-01T19:50:47.758Z"
+      "checkedAt": "2027-01-02T06:06:10.960Z"
     }
   ],
-  "completedAt": "2027-01-01T19:50:48.168Z",
+  "completedAt": "2027-01-02T06:06:11.319Z",
   "successfulSources": 18,
   "failedSources": 7
 }
